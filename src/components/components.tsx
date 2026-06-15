@@ -187,7 +187,7 @@ export const Spinner = styled.div`
   }
 `;
 
-export const ErrorBox = styled.div`
+export const ErrorBox = styled.div.attrs({ role: 'alert' })`
   padding: 1rem;
   margin-bottom: 1rem;
   color: #b91c1c;
