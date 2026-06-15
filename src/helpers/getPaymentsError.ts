@@ -5,7 +5,6 @@ import { PaymentSearchResponse } from "../types/payment";
 export const getPaymentsError = (
   queryError: unknown,
   data: PaymentSearchResponse | undefined,
-  submittedSearch: string
 ): string | null => {
   if (axios.isAxiosError(queryError)) {
     switch (queryError.response?.status) {
@@ -14,7 +13,7 @@ export const getPaymentsError = (
       default:  return I18N.SOMETHING_WENT_WRONG;
     }
   }
-  if (queryError) return I18N.SOMETHING_WENT_WRONG;   // non-axios errors
-  if (submittedSearch && data?.payments.length === 0) return I18N.PAYMENT_NOT_FOUND;
+  if (queryError) return I18N.SOMETHING_WENT_WRONG;   
+  if ( data?.payments.length === 0) return I18N.PAYMENT_NOT_FOUND;
   return null;
 };

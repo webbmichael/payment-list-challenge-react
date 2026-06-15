@@ -1,25 +1,1696 @@
 <?xml version="1.0" encoding="UTF-8" ?>
-<testsuites name="vitest tests" tests="4" failures="1" errors="0" time="1.11485775">
-    <testsuite name="src/components/__tests__/PaymentsPage.test.tsx" timestamp="2026-06-12T09:09:25.904Z" hostname="My-maccy.lan" tests="4" failures="1" errors="0" skipped="0" time="1.11485775">
-        <testcase classname="src/components/__tests__/PaymentsPage.test.tsx" name="PaymentsPage - Error message &gt; does not render the error message when there is no error" time="0.053361666">
+<testsuites name="vitest tests" tests="15" failures="0" errors="0" time="0.314022416">
+    <testsuite name="src/App.test.tsx" timestamp="2026-06-12T20:30:34.666Z" hostname="Michaels-Macbook-Air.local" tests="11" failures="0" errors="0" skipped="0" time="0.191950458">
+        <testcase classname="src/App.test.tsx" name="App - Step 1: Basic Payment List &gt; should fetch and display payments in a table with page=1 and pageSize=5" time="0.078308625">
             <system-out>
-Fetching payments with search: 
+data [90mundefined[39m
 
-            </system-out>
-        </testcase>
-        <testcase classname="src/components/__tests__/PaymentsPage.test.tsx" name="PaymentsPage - Currency filter &gt; includes a default &apos;all currencies&apos; option" time="0.010341708">
-            <system-out>
-Fetching payments with search: 
+data {
+  payments: [
+    {
+      id: [32m&apos;pay_134_1&apos;[39m,
+      customerName: [32m&apos;Alice Green&apos;[39m,
+      amount: [33m250[39m,
+      customerAddress: [32m&apos;101 Green St, Springfield, USA&apos;[39m,
+      currency: [32m&apos;USD&apos;[39m,
+      status: [32m&apos;completed&apos;[39m,
+      date: [32m&apos;2024-04-15T10:00:00Z&apos;[39m,
+      description: [32m&apos;Service payment&apos;[39m
+    },
+    {
+      id: [32m&apos;pay_134_2&apos;[39m,
+      customerName: [32m&apos;Bob Red&apos;[39m,
+      amount: [33m150.5[39m,
+      customerAddress: [32m&apos;202 Red Ave, Paris, France&apos;[39m,
+      currency: [32m&apos;EUR&apos;[39m,
+      status: [32m&apos;pending&apos;[39m,
+      date: [32m&apos;2024-04-15T11:00:00Z&apos;[39m,
+      description: [32m&apos;Product purchase&apos;[39m
+    },
+    {
+      id: [32m&apos;pay_134_3&apos;[39m,
+      customerName: [32m&apos;Eva White&apos;[39m,
+      amount: [33m120.75[39m,
+      customerAddress: [32m&apos;303 White Blvd, London, UK&apos;[39m,
+      currency: [32m&apos;GBP&apos;[39m,
+      status: [32m&apos;completed&apos;[39m,
+      date: [32m&apos;2024-04-16T09:30:00Z&apos;[39m,
+      description: [32m&apos;Annual fee&apos;[39m
+    },
+    {
+      id: [32m&apos;pay_134_4&apos;[39m,
+      customerName: [32m&apos;David Black&apos;[39m,
+      amount: [33m200[39m,
+      customerAddress: [32m&apos;404 Black Ln, Tokyo, Japan&apos;[39m,
+      currency: [32m&apos;JPY&apos;[39m,
+      status: [32m&apos;pending&apos;[39m,
+      date: [32m&apos;2024-04-17T10:00:00Z&apos;[39m,
+      description: [32m&apos;One-time payment&apos;[39m
+    },
+    {
+      id: [32m&apos;pay_134_5&apos;[39m,
+      customerName: [32m&apos;Fiona Yellow&apos;[39m,
+      amount: [33m85.25[39m,
+      customerAddress: [32m&apos;505 Yellow Way, Sydney, Australia&apos;[39m,
+      currency: [32m&apos;AUD&apos;[39m,
+      status: [32m&apos;failed&apos;[39m,
+      date: [32m&apos;2024-04-18T11:00:00Z&apos;[39m,
+      description: [32m&apos;Refunded service&apos;[39m
+    }
+  ],
+  total: [33m77[39m,
+  page: [33m1[39m,
+  pageSize: [33m5[39m
+}
 
-            </system-out>
-        </testcase>
-        <testcase classname="src/components/__tests__/PaymentsPage.test.tsx" name="PaymentsPage - Currency filter &gt; only shows payments matching the selected currency" time="1.025753458">
-            <system-out>
-Fetching payments with search: 
+Table rows found: [
+  [36m&lt;ref *1&gt;[39m HTMLTableRowElement {
+    [32m&apos;__reactFiber$u5j1danujc7&apos;[39m: FiberNode {
+      tag: [33m5[39m,
+      key: [1mnull[22m,
+      elementType: [32m&apos;tr&apos;[39m,
+      type: [32m&apos;tr&apos;[39m,
+      stateNode: [36m[Circular *1][39m,
+      return: [36m[FiberNode][39m,
+      child: [36m[FiberNode][39m,
+      sibling: [1mnull[22m,
+      index: [33m0[39m,
+      ref: [1mnull[22m,
+      refCleanup: [1mnull[22m,
+      pendingProps: [36m[Object][39m,
+      memoizedProps: [36m[Object][39m,
+      updateQueue: [1mnull[22m,
+      memoizedState: [1mnull[22m,
+      dependencies: [1mnull[22m,
+      mode: [33m1[39m,
+      flags: [33m0[39m,
+      subtreeFlags: [33m1572865[39m,
+      deletions: [1mnull[22m,
+      lanes: [33m0[39m,
+      childLanes: [33m0[39m,
+      alternate: [36m[FiberNode][39m,
+      actualDuration: [33m-0[39m,
+      actualStartTime: [33m844.149959[39m,
+      selfBaseDuration: [33m-0[39m,
+      treeBaseDuration: [33m-0[39m,
+      _debugInfo: [1mnull[22m,
+      _debugOwner: [36m[FiberNode][39m,
+      _debugStack: Error: react-stack-top-frame
+          at Object.createElement [90m(/Users/michaelwebb/dev/payment-list-challenge-react/[39mnode_modules/[4mreact[24m/cjs/react.development.js:1032:20[90m)[39m
+          at useStyledComponentImpl [90m(/Users/michaelwebb/dev/payment-list-challenge-react/[39mnode_modules/[4mstyled-components[24m/src/models/StyledComponent.ts:198:23[90m)[39m
+          at I [90m(/Users/michaelwebb/dev/payment-list-challenge-react/[39mnode_modules/[4mstyled-components[24m/src/models/StyledComponent.ts:255:12[90m)[39m
+          at Object.react-stack-bottom-frame [90m(/Users/michaelwebb/dev/payment-list-challenge-react/[39mnode_modules/[4mreact-dom[24m/cjs/react-dom-client.development.js:23863:20[90m)[39m
+          at renderWithHooks [90m(/Users/michaelwebb/dev/payment-list-challenge-react/[39mnode_modules/[4mreact-dom[24m/cjs/react-dom-client.development.js:5529:22[90m)[39m
+          at updateForwardRef [90m(/Users/michaelwebb/dev/payment-list-challenge-react/[39mnode_modules/[4mreact-dom[24m/cjs/react-dom-client.development.js:8645:19[90m)[39m
+          at beginWork [90m(/Users/michaelwebb/dev/payment-list-challenge-react/[39mnode_modules/[4mreact-dom[24m/cjs/react-dom-client.development.js:10861:18[90m)[39m
+          at runWithFiberInDEV [90m(/Users/michaelwebb/dev/payment-list-challenge-react/[39mnode_modules/[4mreact-dom[24m/cjs/react-dom-client.development.js:1522:13[90m)[39m
+          at performUnitOfWork [90m(/Users/michaelwebb/dev/payment-list-challenge-react/[39mnode_modules/[4mreact-dom[24m/cjs/react-dom-client.development.js:15140:22[90m)[39m
+          at workLoopSync [90m(/Users/michaelwebb/dev/payment-list-challenge-react/[39mnode_modules/[4mreact-dom[24m/cjs/react-dom-client.development.js:14956:41[90m)[39m,
+      _debugTask: [1mnull[22m,
+      _debugNeedsRemount: [33mfalse[39m,
+      _debugHookTypes: [1mnull[22m
+    },
+    [32m&apos;__reactProps$u5j1danujc7&apos;[39m: { children: [36m[Array][39m, className: [32m&apos;sc-hwddKA dZtaYe&apos;[39m },
+    [32mSymbol(SameObject caches)[39m: [Object: null prototype] {
+      attributes: NamedNodeMap {},
+      childNodes: NodeList {}
+    }
+  },
+  [36m&lt;ref *2&gt;[39m HTMLTableRowElement {
+    [32m&apos;__reactFiber$u5j1danujc7&apos;[39m: FiberNode {
+      tag: [33m5[39m,
+      key: [1mnull[22m,
+      elementType: [32m&apos;tr&apos;[39m,
+      type: [32m&apos;tr&apos;[39m,
+      stateNode: [36m[Circular *2][39m,
+      return: [36m[FiberNode][39m,
+      child: [36m[FiberNode][39m,
+      sibling: [1mnull[22m,
+      index: [33m0[39m,
+      ref: [1mnull[22m,
+      refCleanup: [1mnull[22m,
+      pendingProps: [36m[Object][39m,
+      memoizedProps: [36m[Object][39m,
+      updateQueue: [1mnull[22m,
+      memoizedState: [1mnull[22m,
+      dependencies: [1mnull[22m,
+      mode: [33m1[39m,
+      flags: [33m0[39m,
+      subtreeFlags: [33m1572865[39m,
+      deletions: [1mnull[22m,
+      lanes: [33m0[39m,
+      childLanes: [33m0[39m,
+      alternate: [1mnull[22m,
+      actualDuration: [33m-0[39m,
+      actualStartTime: [33m891.205875[39m,
+      selfBaseDuration: [33m-0[39m,
+      treeBaseDuration: [33m-0[39m,
+      _debugInfo: [1mnull[22m,
+      _debugOwner: [36m[FiberNode][39m,
+      _debugStack: Error: react-stack-top-frame
+          at Object.createElement [90m(/Users/michaelwebb/dev/payment-list-challenge-react/[39mnode_modules/[4mreact[24m/cjs/react.development.js:1032:20[90m)[39m
+          at useStyledComponentImpl [90m(/Users/michaelwebb/dev/payment-list-challenge-react/[39mnode_modules/[4mstyled-components[24m/src/models/StyledComponent.ts:198:23[90m)[39m
+          at I [90m(/Users/michaelwebb/dev/payment-list-challenge-react/[39mnode_modules/[4mstyled-components[24m/src/models/StyledComponent.ts:255:12[90m)[39m
+          at Object.react-stack-bottom-frame [90m(/Users/michaelwebb/dev/payment-list-challenge-react/[39mnode_modules/[4mreact-dom[24m/cjs/react-dom-client.development.js:23863:20[90m)[39m
+          at renderWithHooks [90m(/Users/michaelwebb/dev/payment-list-challenge-react/[39mnode_modules/[4mreact-dom[24m/cjs/react-dom-client.development.js:5529:22[90m)[39m
+          at updateForwardRef [90m(/Users/michaelwebb/dev/payment-list-challenge-react/[39mnode_modules/[4mreact-dom[24m/cjs/react-dom-client.development.js:8645:19[90m)[39m
+          at beginWork [90m(/Users/michaelwebb/dev/payment-list-challenge-react/[39mnode_modules/[4mreact-dom[24m/cjs/react-dom-client.development.js:10861:18[90m)[39m
+          at runWithFiberInDEV [90m(/Users/michaelwebb/dev/payment-list-challenge-react/[39mnode_modules/[4mreact-dom[24m/cjs/react-dom-client.development.js:1522:13[90m)[39m
+          at performUnitOfWork [90m(/Users/michaelwebb/dev/payment-list-challenge-react/[39mnode_modules/[4mreact-dom[24m/cjs/react-dom-client.development.js:15140:22[90m)[39m
+          at workLoopSync [90m(/Users/michaelwebb/dev/payment-list-challenge-react/[39mnode_modules/[4mreact-dom[24m/cjs/react-dom-client.development.js:14956:41[90m)[39m,
+      _debugTask: [1mnull[22m,
+      _debugNeedsRemount: [33mfalse[39m,
+      _debugHookTypes: [1mnull[22m
+    },
+    [32m&apos;__reactProps$u5j1danujc7&apos;[39m: { children: [36m[Array][39m, className: [32m&apos;sc-eqYatC jimWgY&apos;[39m },
+    [32mSymbol(SameObject caches)[39m: [Object: null prototype] { childNodes: NodeList {} }
+  },
+  [36m&lt;ref *3&gt;[39m HTMLTableRowElement {
+    [32m&apos;__reactFiber$u5j1danujc7&apos;[39m: FiberNode {
+      tag: [33m5[39m,
+      key: [1mnull[22m,
+      elementType: [32m&apos;tr&apos;[39m,
+      type: [32m&apos;tr&apos;[39m,
+      stateNode: [36m[Circular *3][39m,
+      return: [36m[FiberNode][39m,
+      child: [36m[FiberNode][39m,
+      sibling: [1mnull[22m,
+      index: [33m0[39m,
+      ref: [1mnull[22m,
+      refCleanup: [1mnull[22m,
+      pendingProps: [36m[Object][39m,
+      memoizedProps: [36m[Object][39m,
+      updateQueue: [1mnull[22m,
+      memoizedState: [1mnull[22m,
+      dependencies: [1mnull[22m,
+      mode: [33m1[39m,
+      flags: [33m0[39m,
+      subtreeFlags: [33m1572865[39m,
+      deletions: [1mnull[22m,
+      lanes: [33m0[39m,
+      childLanes: [33m0[39m,
+      alternate: [1mnull[22m,
+      actualDuration: [33m-0[39m,
+      actualStartTime: [33m891.511125[39m,
+      selfBaseDuration: [33m-0[39m,
+      treeBaseDuration: [33m-0[39m,
+      _debugInfo: [1mnull[22m,
+      _debugOwner: [36m[FiberNode][39m,
+      _debugStack: Error: react-stack-top-frame
+          at Object.createElement [90m(/Users/michaelwebb/dev/payment-list-challenge-react/[39mnode_modules/[4mreact[24m/cjs/react.development.js:1032:20[90m)[39m
+          at useStyledComponentImpl [90m(/Users/michaelwebb/dev/payment-list-challenge-react/[39mnode_modules/[4mstyled-components[24m/src/models/StyledComponent.ts:198:23[90m)[39m
+          at I [90m(/Users/michaelwebb/dev/payment-list-challenge-react/[39mnode_modules/[4mstyled-components[24m/src/models/StyledComponent.ts:255:12[90m)[39m
+          at Object.react-stack-bottom-frame [90m(/Users/michaelwebb/dev/payment-list-challenge-react/[39mnode_modules/[4mreact-dom[24m/cjs/react-dom-client.development.js:23863:20[90m)[39m
+          at renderWithHooks [90m(/Users/michaelwebb/dev/payment-list-challenge-react/[39mnode_modules/[4mreact-dom[24m/cjs/react-dom-client.development.js:5529:22[90m)[39m
+          at updateForwardRef [90m(/Users/michaelwebb/dev/payment-list-challenge-react/[39mnode_modules/[4mreact-dom[24m/cjs/react-dom-client.development.js:8645:19[90m)[39m
+          at beginWork [90m(/Users/michaelwebb/dev/payment-list-challenge-react/[39mnode_modules/[4mreact-dom[24m/cjs/react-dom-client.development.js:10861:18[90m)[39m
+          at runWithFiberInDEV [90m(/Users/michaelwebb/dev/payment-list-challenge-react/[39mnode_modules/[4mreact-dom[24m/cjs/react-dom-client.development.js:1522:13[90m)[39m
+          at performUnitOfWork [90m(/Users/michaelwebb/dev/payment-list-challenge-react/[39mnode_modules/[4mreact-dom[24m/cjs/react-dom-client.development.js:15140:22[90m)[39m
+          at workLoopSync [90m(/Users/michaelwebb/dev/payment-list-challenge-react/[39mnode_modules/[4mreact-dom[24m/cjs/react-dom-client.development.js:14956:41[90m)[39m,
+      _debugTask: [1mnull[22m,
+      _debugNeedsRemount: [33mfalse[39m,
+      _debugHookTypes: [1mnull[22m
+    },
+    [32m&apos;__reactProps$u5j1danujc7&apos;[39m: { children: [36m[Array][39m, className: [32m&apos;sc-eqYatC jimWgY&apos;[39m },
+    [32mSymbol(SameObject caches)[39m: [Object: null prototype] { childNodes: NodeList {} }
+  },
+  [36m&lt;ref *4&gt;[39m HTMLTableRowElement {
+    [32m&apos;__reactFiber$u5j1danujc7&apos;[39m: FiberNode {
+      tag: [33m5[39m,
+      key: [1mnull[22m,
+      elementType: [32m&apos;tr&apos;[39m,
+      type: [32m&apos;tr&apos;[39m,
+      stateNode: [36m[Circular *4][39m,
+      return: [36m[FiberNode][39m,
+      child: [36m[FiberNode][39m,
+      sibling: [1mnull[22m,
+      index: [33m0[39m,
+      ref: [1mnull[22m,
+      refCleanup: [1mnull[22m,
+      pendingProps: [36m[Object][39m,
+      memoizedProps: [36m[Object][39m,
+      updateQueue: [1mnull[22m,
+      memoizedState: [1mnull[22m,
+      dependencies: [1mnull[22m,
+      mode: [33m1[39m,
+      flags: [33m0[39m,
+      subtreeFlags: [33m1572865[39m,
+      deletions: [1mnull[22m,
+      lanes: [33m0[39m,
+      childLanes: [33m0[39m,
+      alternate: [1mnull[22m,
+      actualDuration: [33m-0[39m,
+      actualStartTime: [33m891.711167[39m,
+      selfBaseDuration: [33m-0[39m,
+      treeBaseDuration: [33m-0[39m,
+      _debugInfo: [1mnull[22m,
+      _debugOwner: [36m[FiberNode][39m,
+      _debugStack: Error: react-stack-top-frame
+          at Object.createElement [90m(/Users/michaelwebb/dev/payment-list-challenge-react/[39mnode_modules/[4mreact[24m/cjs/react.development.js:1032:20[90m)[39m
+          at useStyledComponentImpl [90m(/Users/michaelwebb/dev/payment-list-challenge-react/[39mnode_modules/[4mstyled-components[24m/src/models/StyledComponent.ts:198:23[90m)[39m
+          at I [90m(/Users/michaelwebb/dev/payment-list-challenge-react/[39mnode_modules/[4mstyled-components[24m/src/models/StyledComponent.ts:255:12[90m)[39m
+          at Object.react-stack-bottom-frame [90m(/Users/michaelwebb/dev/payment-list-challenge-react/[39mnode_modules/[4mreact-dom[24m/cjs/react-dom-client.development.js:23863:20[90m)[39m
+          at renderWithHooks [90m(/Users/michaelwebb/dev/payment-list-challenge-react/[39mnode_modules/[4mreact-dom[24m/cjs/react-dom-client.development.js:5529:22[90m)[39m
+          at updateForwardRef [90m(/Users/michaelwebb/dev/payment-list-challenge-react/[39mnode_modules/[4mreact-dom[24m/cjs/react-dom-client.development.js:8645:19[90m)[39m
+          at beginWork [90m(/Users/michaelwebb/dev/payment-list-challenge-react/[39mnode_modules/[4mreact-dom[24m/cjs/react-dom-client.development.js:10861:18[90m)[39m
+          at runWithFiberInDEV [90m(/Users/michaelwebb/dev/payment-list-challenge-react/[39mnode_modules/[4mreact-dom[24m/cjs/react-dom-client.development.js:1522:13[90m)[39m
+          at performUnitOfWork [90m(/Users/michaelwebb/dev/payment-list-challenge-react/[39mnode_modules/[4mreact-dom[24m/cjs/react-dom-client.development.js:15140:22[90m)[39m
+          at workLoopSync [90m(/Users/michaelwebb/dev/payment-list-challenge-react/[39mnode_modules/[4mreact-dom[24m/cjs/react-dom-client.development.js:14956:41[90m)[39m,
+      _debugTask: [1mnull[22m,
+      _debugNeedsRemount: [33mfalse[39m,
+      _debugHookTypes: [1mnull[22m
+    },
+    [32m&apos;__reactProps$u5j1danujc7&apos;[39m: { children: [36m[Array][39m, className: [32m&apos;sc-eqYatC jimWgY&apos;[39m },
+    [32mSymbol(SameObject caches)[39m: [Object: null prototype] { childNodes: NodeList {} }
+  },
+  [36m&lt;ref *5&gt;[39m HTMLTableRowElement {
+    [32m&apos;__reactFiber$u5j1danujc7&apos;[39m: FiberNode {
+      tag: [33m5[39m,
+      key: [1mnull[22m,
+      elementType: [32m&apos;tr&apos;[39m,
+      type: [32m&apos;tr&apos;[39m,
+      stateNode: [36m[Circular *5][39m,
+      return: [36m[FiberNode][39m,
+      child: [36m[FiberNode][39m,
+      sibling: [1mnull[22m,
+      index: [33m0[39m,
+      ref: [1mnull[22m,
+      refCleanup: [1mnull[22m,
+      pendingProps: [36m[Object][39m,
+      memoizedProps: [36m[Object][39m,
+      updateQueue: [1mnull[22m,
+      memoizedState: [1mnull[22m,
+      dependencies: [1mnull[22m,
+      mode: [33m1[39m,
+      flags: [33m0[39m,
+      subtreeFlags: [33m1572865[39m,
+      deletions: [1mnull[22m,
+      lanes: [33m0[39m,
+      childLanes: [33m0[39m,
+      alternate: [1mnull[22m,
+      actualDuration: [33m-0[39m,
+      actualStartTime: [33m891.896375[39m,
+      selfBaseDuration: [33m-0[39m,
+      treeBaseDuration: [33m-0[39m,
+      _debugInfo: [1mnull[22m,
+      _debugOwner: [36m[FiberNode][39m,
+      _debugStack: Error: react-stack-top-frame
+          at Object.createElement [90m(/Users/michaelwebb/dev/payment-list-challenge-react/[39mnode_modules/[4mreact[24m/cjs/react.development.js:1032:20[90m)[39m
+          at useStyledComponentImpl [90m(/Users/michaelwebb/dev/payment-list-challenge-react/[39mnode_modules/[4mstyled-components[24m/src/models/StyledComponent.ts:198:23[90m)[39m
+          at I [90m(/Users/michaelwebb/dev/payment-list-challenge-react/[39mnode_modules/[4mstyled-components[24m/src/models/StyledComponent.ts:255:12[90m)[39m
+          at Object.react-stack-bottom-frame [90m(/Users/michaelwebb/dev/payment-list-challenge-react/[39mnode_modules/[4mreact-dom[24m/cjs/react-dom-client.development.js:23863:20[90m)[39m
+          at renderWithHooks [90m(/Users/michaelwebb/dev/payment-list-challenge-react/[39mnode_modules/[4mreact-dom[24m/cjs/react-dom-client.development.js:5529:22[90m)[39m
+          at updateForwardRef [90m(/Users/michaelwebb/dev/payment-list-challenge-react/[39mnode_modules/[4mreact-dom[24m/cjs/react-dom-client.development.js:8645:19[90m)[39m
+          at beginWork [90m(/Users/michaelwebb/dev/payment-list-challenge-react/[39mnode_modules/[4mreact-dom[24m/cjs/react-dom-client.development.js:10861:18[90m)[39m
+          at runWithFiberInDEV [90m(/Users/michaelwebb/dev/payment-list-challenge-react/[39mnode_modules/[4mreact-dom[24m/cjs/react-dom-client.development.js:1522:13[90m)[39m
+          at performUnitOfWork [90m(/Users/michaelwebb/dev/payment-list-challenge-react/[39mnode_modules/[4mreact-dom[24m/cjs/react-dom-client.development.js:15140:22[90m)[39m
+          at workLoopSync [90m(/Users/michaelwebb/dev/payment-list-challenge-react/[39mnode_modules/[4mreact-dom[24m/cjs/react-dom-client.development.js:14956:41[90m)[39m,
+      _debugTask: [1mnull[22m,
+      _debugNeedsRemount: [33mfalse[39m,
+      _debugHookTypes: [1mnull[22m
+    },
+    [32m&apos;__reactProps$u5j1danujc7&apos;[39m: { children: [36m[Array][39m, className: [32m&apos;sc-eqYatC jimWgY&apos;[39m },
+    [32mSymbol(SameObject caches)[39m: [Object: null prototype] { childNodes: NodeList {} }
+  },
+  [36m&lt;ref *6&gt;[39m HTMLTableRowElement {
+    [32m&apos;__reactFiber$u5j1danujc7&apos;[39m: FiberNode {
+      tag: [33m5[39m,
+      key: [1mnull[22m,
+      elementType: [32m&apos;tr&apos;[39m,
+      type: [32m&apos;tr&apos;[39m,
+      stateNode: [36m[Circular *6][39m,
+      return: [36m[FiberNode][39m,
+      child: [36m[FiberNode][39m,
+      sibling: [1mnull[22m,
+      index: [33m0[39m,
+      ref: [1mnull[22m,
+      refCleanup: [1mnull[22m,
+      pendingProps: [36m[Object][39m,
+      memoizedProps: [36m[Object][39m,
+      updateQueue: [1mnull[22m,
+      memoizedState: [1mnull[22m,
+      dependencies: [1mnull[22m,
+      mode: [33m1[39m,
+      flags: [33m0[39m,
+      subtreeFlags: [33m1572865[39m,
+      deletions: [1mnull[22m,
+      lanes: [33m0[39m,
+      childLanes: [33m0[39m,
+      alternate: [1mnull[22m,
+      actualDuration: [33m-0[39m,
+      actualStartTime: [33m892.179875[39m,
+      selfBaseDuration: [33m-0[39m,
+      treeBaseDuration: [33m-0[39m,
+      _debugInfo: [1mnull[22m,
+      _debugOwner: [36m[FiberNode][39m,
+      _debugStack: Error: react-stack-top-frame
+          at Object.createElement [90m(/Users/michaelwebb/dev/payment-list-challenge-react/[39mnode_modules/[4mreact[24m/cjs/react.development.js:1032:20[90m)[39m
+          at useStyledComponentImpl [90m(/Users/michaelwebb/dev/payment-list-challenge-react/[39mnode_modules/[4mstyled-components[24m/src/models/StyledComponent.ts:198:23[90m)[39m
+          at I [90m(/Users/michaelwebb/dev/payment-list-challenge-react/[39mnode_modules/[4mstyled-components[24m/src/models/StyledComponent.ts:255:12[90m)[39m
+          at Object.react-stack-bottom-frame [90m(/Users/michaelwebb/dev/payment-list-challenge-react/[39mnode_modules/[4mreact-dom[24m/cjs/react-dom-client.development.js:23863:20[90m)[39m
+          at renderWithHooks [90m(/Users/michaelwebb/dev/payment-list-challenge-react/[39mnode_modules/[4mreact-dom[24m/cjs/react-dom-client.development.js:5529:22[90m)[39m
+          at updateForwardRef [90m(/Users/michaelwebb/dev/payment-list-challenge-react/[39mnode_modules/[4mreact-dom[24m/cjs/react-dom-client.development.js:8645:19[90m)[39m
+          at beginWork [90m(/Users/michaelwebb/dev/payment-list-challenge-react/[39mnode_modules/[4mreact-dom[24m/cjs/react-dom-client.development.js:10861:18[90m)[39m
+          at runWithFiberInDEV [90m(/Users/michaelwebb/dev/payment-list-challenge-react/[39mnode_modules/[4mreact-dom[24m/cjs/react-dom-client.development.js:1522:13[90m)[39m
+          at performUnitOfWork [90m(/Users/michaelwebb/dev/payment-list-challenge-react/[39mnode_modules/[4mreact-dom[24m/cjs/react-dom-client.development.js:15140:22[90m)[39m
+          at workLoopSync [90m(/Users/michaelwebb/dev/payment-list-challenge-react/[39mnode_modules/[4mreact-dom[24m/cjs/react-dom-client.development.js:14956:41[90m)[39m,
+      _debugTask: [1mnull[22m,
+      _debugNeedsRemount: [33mfalse[39m,
+      _debugHookTypes: [1mnull[22m
+    },
+    [32m&apos;__reactProps$u5j1danujc7&apos;[39m: { children: [36m[Array][39m, className: [32m&apos;sc-eqYatC jimWgY&apos;[39m },
+    [32mSymbol(SameObject caches)[39m: [Object: null prototype] { childNodes: NodeList {} }
+  }
+]
 
             </system-out>
             <system-err>
-In HTML, &lt;tr&gt; cannot be a child of &lt;table&gt;. Add a &lt;tbody&gt;, &lt;thead&gt; or &lt;tfoot&gt; to your code to match the DOM tree generated by the browser.
+In HTML, &lt;div&gt; cannot be a child of &lt;tr&gt;.
+This will cause a hydration error.
+
+  ...
+    &lt;QueryClientProvider client={{}}&gt;
+      &lt;div className=&quot;min-h-scre...&quot;&gt;
+        &lt;header&gt;
+        &lt;main className=&quot;max-w-7xl ...&quot;&gt;
+          &lt;PaymentsPage&gt;
+            &lt;styled.div&gt;
+              &lt;div className=&quot;sc-bRKDuR ...&quot;&gt;
+                &lt;form&gt;
+                &lt;styled.div&gt;
+                  &lt;div className=&quot;sc-kNOymR ...&quot;&gt;
+                    &lt;PaymentsTable isLoading={true} payments={[...]}&gt;
+                      &lt;styled.table&gt;
+                        &lt;table className=&quot;sc-dYwGCk ...&quot;&gt;
+                          &lt;styled.thead&gt;
+                          &lt;styled.tbody&gt;
+                            &lt;tbody className=&quot;sc-jaXbil ...&quot;&gt;
+                              &lt;styled.tr&gt;
+&gt;                               &lt;tr className=&quot;sc-eqYatC jimWgY&quot;&gt;
+                                  &lt;styled.div&gt;
+&gt;                                   &lt;div className=&quot;sc-kvnevz gvKGar&quot;&gt;
+                    ...
+
+&lt;tr&gt; cannot contain a nested &lt;div&gt;.
+See this log for the ancestor stack trace.
+
+            </system-err>
+        </testcase>
+        <testcase classname="src/App.test.tsx" name="App - Step 2: Search by Payment ID &gt; should have a search input for payment ID" time="0.004968583">
+            <system-out>
+data {
+  payments: [
+    {
+      id: [32m&apos;pay_134_1&apos;[39m,
+      customerName: [32m&apos;Alice Green&apos;[39m,
+      amount: [33m250[39m,
+      customerAddress: [32m&apos;101 Green St, Springfield, USA&apos;[39m,
+      currency: [32m&apos;USD&apos;[39m,
+      status: [32m&apos;completed&apos;[39m,
+      date: [32m&apos;2024-04-15T10:00:00Z&apos;[39m,
+      description: [32m&apos;Service payment&apos;[39m
+    },
+    {
+      id: [32m&apos;pay_134_2&apos;[39m,
+      customerName: [32m&apos;Bob Red&apos;[39m,
+      amount: [33m150.5[39m,
+      customerAddress: [32m&apos;202 Red Ave, Paris, France&apos;[39m,
+      currency: [32m&apos;EUR&apos;[39m,
+      status: [32m&apos;pending&apos;[39m,
+      date: [32m&apos;2024-04-15T11:00:00Z&apos;[39m,
+      description: [32m&apos;Product purchase&apos;[39m
+    },
+    {
+      id: [32m&apos;pay_134_3&apos;[39m,
+      customerName: [32m&apos;Eva White&apos;[39m,
+      amount: [33m120.75[39m,
+      customerAddress: [32m&apos;303 White Blvd, London, UK&apos;[39m,
+      currency: [32m&apos;GBP&apos;[39m,
+      status: [32m&apos;completed&apos;[39m,
+      date: [32m&apos;2024-04-16T09:30:00Z&apos;[39m,
+      description: [32m&apos;Annual fee&apos;[39m
+    },
+    {
+      id: [32m&apos;pay_134_4&apos;[39m,
+      customerName: [32m&apos;David Black&apos;[39m,
+      amount: [33m200[39m,
+      customerAddress: [32m&apos;404 Black Ln, Tokyo, Japan&apos;[39m,
+      currency: [32m&apos;JPY&apos;[39m,
+      status: [32m&apos;pending&apos;[39m,
+      date: [32m&apos;2024-04-17T10:00:00Z&apos;[39m,
+      description: [32m&apos;One-time payment&apos;[39m
+    },
+    {
+      id: [32m&apos;pay_134_5&apos;[39m,
+      customerName: [32m&apos;Fiona Yellow&apos;[39m,
+      amount: [33m85.25[39m,
+      customerAddress: [32m&apos;505 Yellow Way, Sydney, Australia&apos;[39m,
+      currency: [32m&apos;AUD&apos;[39m,
+      status: [32m&apos;failed&apos;[39m,
+      date: [32m&apos;2024-04-18T11:00:00Z&apos;[39m,
+      description: [32m&apos;Refunded service&apos;[39m
+    }
+  ],
+  total: [33m77[39m,
+  page: [33m1[39m,
+  pageSize: [33m5[39m
+}
+
+            </system-out>
+        </testcase>
+        <testcase classname="src/App.test.tsx" name="App - Step 2: Search by Payment ID &gt; should search for payments by payment ID" time="0.0173805">
+            <system-out>
+data {
+  payments: [
+    {
+      id: [32m&apos;pay_134_1&apos;[39m,
+      customerName: [32m&apos;Alice Green&apos;[39m,
+      amount: [33m250[39m,
+      customerAddress: [32m&apos;101 Green St, Springfield, USA&apos;[39m,
+      currency: [32m&apos;USD&apos;[39m,
+      status: [32m&apos;completed&apos;[39m,
+      date: [32m&apos;2024-04-15T10:00:00Z&apos;[39m,
+      description: [32m&apos;Service payment&apos;[39m
+    },
+    {
+      id: [32m&apos;pay_134_2&apos;[39m,
+      customerName: [32m&apos;Bob Red&apos;[39m,
+      amount: [33m150.5[39m,
+      customerAddress: [32m&apos;202 Red Ave, Paris, France&apos;[39m,
+      currency: [32m&apos;EUR&apos;[39m,
+      status: [32m&apos;pending&apos;[39m,
+      date: [32m&apos;2024-04-15T11:00:00Z&apos;[39m,
+      description: [32m&apos;Product purchase&apos;[39m
+    },
+    {
+      id: [32m&apos;pay_134_3&apos;[39m,
+      customerName: [32m&apos;Eva White&apos;[39m,
+      amount: [33m120.75[39m,
+      customerAddress: [32m&apos;303 White Blvd, London, UK&apos;[39m,
+      currency: [32m&apos;GBP&apos;[39m,
+      status: [32m&apos;completed&apos;[39m,
+      date: [32m&apos;2024-04-16T09:30:00Z&apos;[39m,
+      description: [32m&apos;Annual fee&apos;[39m
+    },
+    {
+      id: [32m&apos;pay_134_4&apos;[39m,
+      customerName: [32m&apos;David Black&apos;[39m,
+      amount: [33m200[39m,
+      customerAddress: [32m&apos;404 Black Ln, Tokyo, Japan&apos;[39m,
+      currency: [32m&apos;JPY&apos;[39m,
+      status: [32m&apos;pending&apos;[39m,
+      date: [32m&apos;2024-04-17T10:00:00Z&apos;[39m,
+      description: [32m&apos;One-time payment&apos;[39m
+    },
+    {
+      id: [32m&apos;pay_134_5&apos;[39m,
+      customerName: [32m&apos;Fiona Yellow&apos;[39m,
+      amount: [33m85.25[39m,
+      customerAddress: [32m&apos;505 Yellow Way, Sydney, Australia&apos;[39m,
+      currency: [32m&apos;AUD&apos;[39m,
+      status: [32m&apos;failed&apos;[39m,
+      date: [32m&apos;2024-04-18T11:00:00Z&apos;[39m,
+      description: [32m&apos;Refunded service&apos;[39m
+    }
+  ],
+  total: [33m77[39m,
+  page: [33m1[39m,
+  pageSize: [33m5[39m
+}
+data {
+  payments: [
+    {
+      id: [32m&apos;pay_134_1&apos;[39m,
+      customerName: [32m&apos;Alice Green&apos;[39m,
+      amount: [33m250[39m,
+      customerAddress: [32m&apos;101 Green St, Springfield, USA&apos;[39m,
+      currency: [32m&apos;USD&apos;[39m,
+      status: [32m&apos;completed&apos;[39m,
+      date: [32m&apos;2024-04-15T10:00:00Z&apos;[39m,
+      description: [32m&apos;Service payment&apos;[39m
+    },
+    {
+      id: [32m&apos;pay_134_2&apos;[39m,
+      customerName: [32m&apos;Bob Red&apos;[39m,
+      amount: [33m150.5[39m,
+      customerAddress: [32m&apos;202 Red Ave, Paris, France&apos;[39m,
+      currency: [32m&apos;EUR&apos;[39m,
+      status: [32m&apos;pending&apos;[39m,
+      date: [32m&apos;2024-04-15T11:00:00Z&apos;[39m,
+      description: [32m&apos;Product purchase&apos;[39m
+    },
+    {
+      id: [32m&apos;pay_134_3&apos;[39m,
+      customerName: [32m&apos;Eva White&apos;[39m,
+      amount: [33m120.75[39m,
+      customerAddress: [32m&apos;303 White Blvd, London, UK&apos;[39m,
+      currency: [32m&apos;GBP&apos;[39m,
+      status: [32m&apos;completed&apos;[39m,
+      date: [32m&apos;2024-04-16T09:30:00Z&apos;[39m,
+      description: [32m&apos;Annual fee&apos;[39m
+    },
+    {
+      id: [32m&apos;pay_134_4&apos;[39m,
+      customerName: [32m&apos;David Black&apos;[39m,
+      amount: [33m200[39m,
+      customerAddress: [32m&apos;404 Black Ln, Tokyo, Japan&apos;[39m,
+      currency: [32m&apos;JPY&apos;[39m,
+      status: [32m&apos;pending&apos;[39m,
+      date: [32m&apos;2024-04-17T10:00:00Z&apos;[39m,
+      description: [32m&apos;One-time payment&apos;[39m
+    },
+    {
+      id: [32m&apos;pay_134_5&apos;[39m,
+      customerName: [32m&apos;Fiona Yellow&apos;[39m,
+      amount: [33m85.25[39m,
+      customerAddress: [32m&apos;505 Yellow Way, Sydney, Australia&apos;[39m,
+      currency: [32m&apos;AUD&apos;[39m,
+      status: [32m&apos;failed&apos;[39m,
+      date: [32m&apos;2024-04-18T11:00:00Z&apos;[39m,
+      description: [32m&apos;Refunded service&apos;[39m
+    }
+  ],
+  total: [33m77[39m,
+  page: [33m1[39m,
+  pageSize: [33m5[39m
+}
+data {
+  payments: [
+    {
+      id: [32m&apos;pay_134_1&apos;[39m,
+      customerName: [32m&apos;Alice Green&apos;[39m,
+      amount: [33m250[39m,
+      customerAddress: [32m&apos;101 Green St, Springfield, USA&apos;[39m,
+      currency: [32m&apos;USD&apos;[39m,
+      status: [32m&apos;completed&apos;[39m,
+      date: [32m&apos;2024-04-15T10:00:00Z&apos;[39m,
+      description: [32m&apos;Service payment&apos;[39m
+    },
+    {
+      id: [32m&apos;pay_134_2&apos;[39m,
+      customerName: [32m&apos;Bob Red&apos;[39m,
+      amount: [33m150.5[39m,
+      customerAddress: [32m&apos;202 Red Ave, Paris, France&apos;[39m,
+      currency: [32m&apos;EUR&apos;[39m,
+      status: [32m&apos;pending&apos;[39m,
+      date: [32m&apos;2024-04-15T11:00:00Z&apos;[39m,
+      description: [32m&apos;Product purchase&apos;[39m
+    },
+    {
+      id: [32m&apos;pay_134_3&apos;[39m,
+      customerName: [32m&apos;Eva White&apos;[39m,
+      amount: [33m120.75[39m,
+      customerAddress: [32m&apos;303 White Blvd, London, UK&apos;[39m,
+      currency: [32m&apos;GBP&apos;[39m,
+      status: [32m&apos;completed&apos;[39m,
+      date: [32m&apos;2024-04-16T09:30:00Z&apos;[39m,
+      description: [32m&apos;Annual fee&apos;[39m
+    },
+    {
+      id: [32m&apos;pay_134_4&apos;[39m,
+      customerName: [32m&apos;David Black&apos;[39m,
+      amount: [33m200[39m,
+      customerAddress: [32m&apos;404 Black Ln, Tokyo, Japan&apos;[39m,
+      currency: [32m&apos;JPY&apos;[39m,
+      status: [32m&apos;pending&apos;[39m,
+      date: [32m&apos;2024-04-17T10:00:00Z&apos;[39m,
+      description: [32m&apos;One-time payment&apos;[39m
+    },
+    {
+      id: [32m&apos;pay_134_5&apos;[39m,
+      customerName: [32m&apos;Fiona Yellow&apos;[39m,
+      amount: [33m85.25[39m,
+      customerAddress: [32m&apos;505 Yellow Way, Sydney, Australia&apos;[39m,
+      currency: [32m&apos;AUD&apos;[39m,
+      status: [32m&apos;failed&apos;[39m,
+      date: [32m&apos;2024-04-18T11:00:00Z&apos;[39m,
+      description: [32m&apos;Refunded service&apos;[39m
+    }
+  ],
+  total: [33m77[39m,
+  page: [33m1[39m,
+  pageSize: [33m5[39m
+}
+
+            </system-out>
+        </testcase>
+        <testcase classname="src/App.test.tsx" name="App - Step 3: Clear Filters &gt; should clear all filters when clear button is clicked" time="0.016585334">
+            <system-out>
+data {
+  payments: [
+    {
+      id: [32m&apos;pay_134_1&apos;[39m,
+      customerName: [32m&apos;Alice Green&apos;[39m,
+      amount: [33m250[39m,
+      customerAddress: [32m&apos;101 Green St, Springfield, USA&apos;[39m,
+      currency: [32m&apos;USD&apos;[39m,
+      status: [32m&apos;completed&apos;[39m,
+      date: [32m&apos;2024-04-15T10:00:00Z&apos;[39m,
+      description: [32m&apos;Service payment&apos;[39m
+    },
+    {
+      id: [32m&apos;pay_134_2&apos;[39m,
+      customerName: [32m&apos;Bob Red&apos;[39m,
+      amount: [33m150.5[39m,
+      customerAddress: [32m&apos;202 Red Ave, Paris, France&apos;[39m,
+      currency: [32m&apos;EUR&apos;[39m,
+      status: [32m&apos;pending&apos;[39m,
+      date: [32m&apos;2024-04-15T11:00:00Z&apos;[39m,
+      description: [32m&apos;Product purchase&apos;[39m
+    },
+    {
+      id: [32m&apos;pay_134_3&apos;[39m,
+      customerName: [32m&apos;Eva White&apos;[39m,
+      amount: [33m120.75[39m,
+      customerAddress: [32m&apos;303 White Blvd, London, UK&apos;[39m,
+      currency: [32m&apos;GBP&apos;[39m,
+      status: [32m&apos;completed&apos;[39m,
+      date: [32m&apos;2024-04-16T09:30:00Z&apos;[39m,
+      description: [32m&apos;Annual fee&apos;[39m
+    },
+    {
+      id: [32m&apos;pay_134_4&apos;[39m,
+      customerName: [32m&apos;David Black&apos;[39m,
+      amount: [33m200[39m,
+      customerAddress: [32m&apos;404 Black Ln, Tokyo, Japan&apos;[39m,
+      currency: [32m&apos;JPY&apos;[39m,
+      status: [32m&apos;pending&apos;[39m,
+      date: [32m&apos;2024-04-17T10:00:00Z&apos;[39m,
+      description: [32m&apos;One-time payment&apos;[39m
+    },
+    {
+      id: [32m&apos;pay_134_5&apos;[39m,
+      customerName: [32m&apos;Fiona Yellow&apos;[39m,
+      amount: [33m85.25[39m,
+      customerAddress: [32m&apos;505 Yellow Way, Sydney, Australia&apos;[39m,
+      currency: [32m&apos;AUD&apos;[39m,
+      status: [32m&apos;failed&apos;[39m,
+      date: [32m&apos;2024-04-18T11:00:00Z&apos;[39m,
+      description: [32m&apos;Refunded service&apos;[39m
+    }
+  ],
+  total: [33m77[39m,
+  page: [33m1[39m,
+  pageSize: [33m5[39m
+}
+data {
+  payments: [
+    {
+      id: [32m&apos;pay_134_1&apos;[39m,
+      customerName: [32m&apos;Alice Green&apos;[39m,
+      amount: [33m250[39m,
+      customerAddress: [32m&apos;101 Green St, Springfield, USA&apos;[39m,
+      currency: [32m&apos;USD&apos;[39m,
+      status: [32m&apos;completed&apos;[39m,
+      date: [32m&apos;2024-04-15T10:00:00Z&apos;[39m,
+      description: [32m&apos;Service payment&apos;[39m
+    },
+    {
+      id: [32m&apos;pay_134_2&apos;[39m,
+      customerName: [32m&apos;Bob Red&apos;[39m,
+      amount: [33m150.5[39m,
+      customerAddress: [32m&apos;202 Red Ave, Paris, France&apos;[39m,
+      currency: [32m&apos;EUR&apos;[39m,
+      status: [32m&apos;pending&apos;[39m,
+      date: [32m&apos;2024-04-15T11:00:00Z&apos;[39m,
+      description: [32m&apos;Product purchase&apos;[39m
+    },
+    {
+      id: [32m&apos;pay_134_3&apos;[39m,
+      customerName: [32m&apos;Eva White&apos;[39m,
+      amount: [33m120.75[39m,
+      customerAddress: [32m&apos;303 White Blvd, London, UK&apos;[39m,
+      currency: [32m&apos;GBP&apos;[39m,
+      status: [32m&apos;completed&apos;[39m,
+      date: [32m&apos;2024-04-16T09:30:00Z&apos;[39m,
+      description: [32m&apos;Annual fee&apos;[39m
+    },
+    {
+      id: [32m&apos;pay_134_4&apos;[39m,
+      customerName: [32m&apos;David Black&apos;[39m,
+      amount: [33m200[39m,
+      customerAddress: [32m&apos;404 Black Ln, Tokyo, Japan&apos;[39m,
+      currency: [32m&apos;JPY&apos;[39m,
+      status: [32m&apos;pending&apos;[39m,
+      date: [32m&apos;2024-04-17T10:00:00Z&apos;[39m,
+      description: [32m&apos;One-time payment&apos;[39m
+    },
+    {
+      id: [32m&apos;pay_134_5&apos;[39m,
+      customerName: [32m&apos;Fiona Yellow&apos;[39m,
+      amount: [33m85.25[39m,
+      customerAddress: [32m&apos;505 Yellow Way, Sydney, Australia&apos;[39m,
+      currency: [32m&apos;AUD&apos;[39m,
+      status: [32m&apos;failed&apos;[39m,
+      date: [32m&apos;2024-04-18T11:00:00Z&apos;[39m,
+      description: [32m&apos;Refunded service&apos;[39m
+    }
+  ],
+  total: [33m77[39m,
+  page: [33m1[39m,
+  pageSize: [33m5[39m
+}
+data {
+  payments: [
+    {
+      id: [32m&apos;pay_134_1&apos;[39m,
+      customerName: [32m&apos;Alice Green&apos;[39m,
+      amount: [33m250[39m,
+      customerAddress: [32m&apos;101 Green St, Springfield, USA&apos;[39m,
+      currency: [32m&apos;USD&apos;[39m,
+      status: [32m&apos;completed&apos;[39m,
+      date: [32m&apos;2024-04-15T10:00:00Z&apos;[39m,
+      description: [32m&apos;Service payment&apos;[39m
+    }
+  ],
+  total: [33m1[39m,
+  page: [33m1[39m,
+  pageSize: [33m5[39m
+}
+
+data {
+  payments: [
+    {
+      id: [32m&apos;pay_134_1&apos;[39m,
+      customerName: [32m&apos;Alice Green&apos;[39m,
+      amount: [33m250[39m,
+      customerAddress: [32m&apos;101 Green St, Springfield, USA&apos;[39m,
+      currency: [32m&apos;USD&apos;[39m,
+      status: [32m&apos;completed&apos;[39m,
+      date: [32m&apos;2024-04-15T10:00:00Z&apos;[39m,
+      description: [32m&apos;Service payment&apos;[39m
+    }
+  ],
+  total: [33m1[39m,
+  page: [33m1[39m,
+  pageSize: [33m5[39m
+}
+
+            </system-out>
+        </testcase>
+        <testcase classname="src/App.test.tsx" name="App - Step 4: Handle Payment Not Found &gt; should display error message when payment ID is not found" time="0.018201791">
+            <system-out>
+data {
+  payments: [
+    {
+      id: [32m&apos;pay_134_1&apos;[39m,
+      customerName: [32m&apos;Alice Green&apos;[39m,
+      amount: [33m250[39m,
+      customerAddress: [32m&apos;101 Green St, Springfield, USA&apos;[39m,
+      currency: [32m&apos;USD&apos;[39m,
+      status: [32m&apos;completed&apos;[39m,
+      date: [32m&apos;2024-04-15T10:00:00Z&apos;[39m,
+      description: [32m&apos;Service payment&apos;[39m
+    },
+    {
+      id: [32m&apos;pay_134_2&apos;[39m,
+      customerName: [32m&apos;Bob Red&apos;[39m,
+      amount: [33m150.5[39m,
+      customerAddress: [32m&apos;202 Red Ave, Paris, France&apos;[39m,
+      currency: [32m&apos;EUR&apos;[39m,
+      status: [32m&apos;pending&apos;[39m,
+      date: [32m&apos;2024-04-15T11:00:00Z&apos;[39m,
+      description: [32m&apos;Product purchase&apos;[39m
+    },
+    {
+      id: [32m&apos;pay_134_3&apos;[39m,
+      customerName: [32m&apos;Eva White&apos;[39m,
+      amount: [33m120.75[39m,
+      customerAddress: [32m&apos;303 White Blvd, London, UK&apos;[39m,
+      currency: [32m&apos;GBP&apos;[39m,
+      status: [32m&apos;completed&apos;[39m,
+      date: [32m&apos;2024-04-16T09:30:00Z&apos;[39m,
+      description: [32m&apos;Annual fee&apos;[39m
+    },
+    {
+      id: [32m&apos;pay_134_4&apos;[39m,
+      customerName: [32m&apos;David Black&apos;[39m,
+      amount: [33m200[39m,
+      customerAddress: [32m&apos;404 Black Ln, Tokyo, Japan&apos;[39m,
+      currency: [32m&apos;JPY&apos;[39m,
+      status: [32m&apos;pending&apos;[39m,
+      date: [32m&apos;2024-04-17T10:00:00Z&apos;[39m,
+      description: [32m&apos;One-time payment&apos;[39m
+    },
+    {
+      id: [32m&apos;pay_134_5&apos;[39m,
+      customerName: [32m&apos;Fiona Yellow&apos;[39m,
+      amount: [33m85.25[39m,
+      customerAddress: [32m&apos;505 Yellow Way, Sydney, Australia&apos;[39m,
+      currency: [32m&apos;AUD&apos;[39m,
+      status: [32m&apos;failed&apos;[39m,
+      date: [32m&apos;2024-04-18T11:00:00Z&apos;[39m,
+      description: [32m&apos;Refunded service&apos;[39m
+    }
+  ],
+  total: [33m77[39m,
+  page: [33m1[39m,
+  pageSize: [33m5[39m
+}
+data {
+  payments: [
+    {
+      id: [32m&apos;pay_134_1&apos;[39m,
+      customerName: [32m&apos;Alice Green&apos;[39m,
+      amount: [33m250[39m,
+      customerAddress: [32m&apos;101 Green St, Springfield, USA&apos;[39m,
+      currency: [32m&apos;USD&apos;[39m,
+      status: [32m&apos;completed&apos;[39m,
+      date: [32m&apos;2024-04-15T10:00:00Z&apos;[39m,
+      description: [32m&apos;Service payment&apos;[39m
+    },
+    {
+      id: [32m&apos;pay_134_2&apos;[39m,
+      customerName: [32m&apos;Bob Red&apos;[39m,
+      amount: [33m150.5[39m,
+      customerAddress: [32m&apos;202 Red Ave, Paris, France&apos;[39m,
+      currency: [32m&apos;EUR&apos;[39m,
+      status: [32m&apos;pending&apos;[39m,
+      date: [32m&apos;2024-04-15T11:00:00Z&apos;[39m,
+      description: [32m&apos;Product purchase&apos;[39m
+    },
+    {
+      id: [32m&apos;pay_134_3&apos;[39m,
+      customerName: [32m&apos;Eva White&apos;[39m,
+      amount: [33m120.75[39m,
+      customerAddress: [32m&apos;303 White Blvd, London, UK&apos;[39m,
+      currency: [32m&apos;GBP&apos;[39m,
+      status: [32m&apos;completed&apos;[39m,
+      date: [32m&apos;2024-04-16T09:30:00Z&apos;[39m,
+      description: [32m&apos;Annual fee&apos;[39m
+    },
+    {
+      id: [32m&apos;pay_134_4&apos;[39m,
+      customerName: [32m&apos;David Black&apos;[39m,
+      amount: [33m200[39m,
+      customerAddress: [32m&apos;404 Black Ln, Tokyo, Japan&apos;[39m,
+      currency: [32m&apos;JPY&apos;[39m,
+      status: [32m&apos;pending&apos;[39m,
+      date: [32m&apos;2024-04-17T10:00:00Z&apos;[39m,
+      description: [32m&apos;One-time payment&apos;[39m
+    },
+    {
+      id: [32m&apos;pay_134_5&apos;[39m,
+      customerName: [32m&apos;Fiona Yellow&apos;[39m,
+      amount: [33m85.25[39m,
+      customerAddress: [32m&apos;505 Yellow Way, Sydney, Australia&apos;[39m,
+      currency: [32m&apos;AUD&apos;[39m,
+      status: [32m&apos;failed&apos;[39m,
+      date: [32m&apos;2024-04-18T11:00:00Z&apos;[39m,
+      description: [32m&apos;Refunded service&apos;[39m
+    }
+  ],
+  total: [33m77[39m,
+  page: [33m1[39m,
+  pageSize: [33m5[39m
+}
+data {
+  payments: [
+    {
+      id: [32m&apos;pay_134_1&apos;[39m,
+      customerName: [32m&apos;Alice Green&apos;[39m,
+      amount: [33m250[39m,
+      customerAddress: [32m&apos;101 Green St, Springfield, USA&apos;[39m,
+      currency: [32m&apos;USD&apos;[39m,
+      status: [32m&apos;completed&apos;[39m,
+      date: [32m&apos;2024-04-15T10:00:00Z&apos;[39m,
+      description: [32m&apos;Service payment&apos;[39m
+    },
+    {
+      id: [32m&apos;pay_134_2&apos;[39m,
+      customerName: [32m&apos;Bob Red&apos;[39m,
+      amount: [33m150.5[39m,
+      customerAddress: [32m&apos;202 Red Ave, Paris, France&apos;[39m,
+      currency: [32m&apos;EUR&apos;[39m,
+      status: [32m&apos;pending&apos;[39m,
+      date: [32m&apos;2024-04-15T11:00:00Z&apos;[39m,
+      description: [32m&apos;Product purchase&apos;[39m
+    },
+    {
+      id: [32m&apos;pay_134_3&apos;[39m,
+      customerName: [32m&apos;Eva White&apos;[39m,
+      amount: [33m120.75[39m,
+      customerAddress: [32m&apos;303 White Blvd, London, UK&apos;[39m,
+      currency: [32m&apos;GBP&apos;[39m,
+      status: [32m&apos;completed&apos;[39m,
+      date: [32m&apos;2024-04-16T09:30:00Z&apos;[39m,
+      description: [32m&apos;Annual fee&apos;[39m
+    },
+    {
+      id: [32m&apos;pay_134_4&apos;[39m,
+      customerName: [32m&apos;David Black&apos;[39m,
+      amount: [33m200[39m,
+      customerAddress: [32m&apos;404 Black Ln, Tokyo, Japan&apos;[39m,
+      currency: [32m&apos;JPY&apos;[39m,
+      status: [32m&apos;pending&apos;[39m,
+      date: [32m&apos;2024-04-17T10:00:00Z&apos;[39m,
+      description: [32m&apos;One-time payment&apos;[39m
+    },
+    {
+      id: [32m&apos;pay_134_5&apos;[39m,
+      customerName: [32m&apos;Fiona Yellow&apos;[39m,
+      amount: [33m85.25[39m,
+      customerAddress: [32m&apos;505 Yellow Way, Sydney, Australia&apos;[39m,
+      currency: [32m&apos;AUD&apos;[39m,
+      status: [32m&apos;failed&apos;[39m,
+      date: [32m&apos;2024-04-18T11:00:00Z&apos;[39m,
+      description: [32m&apos;Refunded service&apos;[39m
+    }
+  ],
+  total: [33m77[39m,
+  page: [33m1[39m,
+  pageSize: [33m5[39m
+}
+
+data [90mundefined[39m
+
+            </system-out>
+        </testcase>
+        <testcase classname="src/App.test.tsx" name="App - Step 5: Handle Server Error &gt; should display error message when API returns 500" time="0.012677125">
+            <system-out>
+data {
+  payments: [
+    {
+      id: [32m&apos;pay_134_1&apos;[39m,
+      customerName: [32m&apos;Alice Green&apos;[39m,
+      amount: [33m250[39m,
+      customerAddress: [32m&apos;101 Green St, Springfield, USA&apos;[39m,
+      currency: [32m&apos;USD&apos;[39m,
+      status: [32m&apos;completed&apos;[39m,
+      date: [32m&apos;2024-04-15T10:00:00Z&apos;[39m,
+      description: [32m&apos;Service payment&apos;[39m
+    },
+    {
+      id: [32m&apos;pay_134_2&apos;[39m,
+      customerName: [32m&apos;Bob Red&apos;[39m,
+      amount: [33m150.5[39m,
+      customerAddress: [32m&apos;202 Red Ave, Paris, France&apos;[39m,
+      currency: [32m&apos;EUR&apos;[39m,
+      status: [32m&apos;pending&apos;[39m,
+      date: [32m&apos;2024-04-15T11:00:00Z&apos;[39m,
+      description: [32m&apos;Product purchase&apos;[39m
+    },
+    {
+      id: [32m&apos;pay_134_3&apos;[39m,
+      customerName: [32m&apos;Eva White&apos;[39m,
+      amount: [33m120.75[39m,
+      customerAddress: [32m&apos;303 White Blvd, London, UK&apos;[39m,
+      currency: [32m&apos;GBP&apos;[39m,
+      status: [32m&apos;completed&apos;[39m,
+      date: [32m&apos;2024-04-16T09:30:00Z&apos;[39m,
+      description: [32m&apos;Annual fee&apos;[39m
+    },
+    {
+      id: [32m&apos;pay_134_4&apos;[39m,
+      customerName: [32m&apos;David Black&apos;[39m,
+      amount: [33m200[39m,
+      customerAddress: [32m&apos;404 Black Ln, Tokyo, Japan&apos;[39m,
+      currency: [32m&apos;JPY&apos;[39m,
+      status: [32m&apos;pending&apos;[39m,
+      date: [32m&apos;2024-04-17T10:00:00Z&apos;[39m,
+      description: [32m&apos;One-time payment&apos;[39m
+    },
+    {
+      id: [32m&apos;pay_134_5&apos;[39m,
+      customerName: [32m&apos;Fiona Yellow&apos;[39m,
+      amount: [33m85.25[39m,
+      customerAddress: [32m&apos;505 Yellow Way, Sydney, Australia&apos;[39m,
+      currency: [32m&apos;AUD&apos;[39m,
+      status: [32m&apos;failed&apos;[39m,
+      date: [32m&apos;2024-04-18T11:00:00Z&apos;[39m,
+      description: [32m&apos;Refunded service&apos;[39m
+    }
+  ],
+  total: [33m77[39m,
+  page: [33m1[39m,
+  pageSize: [33m5[39m
+}
+data {
+  payments: [
+    {
+      id: [32m&apos;pay_134_1&apos;[39m,
+      customerName: [32m&apos;Alice Green&apos;[39m,
+      amount: [33m250[39m,
+      customerAddress: [32m&apos;101 Green St, Springfield, USA&apos;[39m,
+      currency: [32m&apos;USD&apos;[39m,
+      status: [32m&apos;completed&apos;[39m,
+      date: [32m&apos;2024-04-15T10:00:00Z&apos;[39m,
+      description: [32m&apos;Service payment&apos;[39m
+    },
+    {
+      id: [32m&apos;pay_134_2&apos;[39m,
+      customerName: [32m&apos;Bob Red&apos;[39m,
+      amount: [33m150.5[39m,
+      customerAddress: [32m&apos;202 Red Ave, Paris, France&apos;[39m,
+      currency: [32m&apos;EUR&apos;[39m,
+      status: [32m&apos;pending&apos;[39m,
+      date: [32m&apos;2024-04-15T11:00:00Z&apos;[39m,
+      description: [32m&apos;Product purchase&apos;[39m
+    },
+    {
+      id: [32m&apos;pay_134_3&apos;[39m,
+      customerName: [32m&apos;Eva White&apos;[39m,
+      amount: [33m120.75[39m,
+      customerAddress: [32m&apos;303 White Blvd, London, UK&apos;[39m,
+      currency: [32m&apos;GBP&apos;[39m,
+      status: [32m&apos;completed&apos;[39m,
+      date: [32m&apos;2024-04-16T09:30:00Z&apos;[39m,
+      description: [32m&apos;Annual fee&apos;[39m
+    },
+    {
+      id: [32m&apos;pay_134_4&apos;[39m,
+      customerName: [32m&apos;David Black&apos;[39m,
+      amount: [33m200[39m,
+      customerAddress: [32m&apos;404 Black Ln, Tokyo, Japan&apos;[39m,
+      currency: [32m&apos;JPY&apos;[39m,
+      status: [32m&apos;pending&apos;[39m,
+      date: [32m&apos;2024-04-17T10:00:00Z&apos;[39m,
+      description: [32m&apos;One-time payment&apos;[39m
+    },
+    {
+      id: [32m&apos;pay_134_5&apos;[39m,
+      customerName: [32m&apos;Fiona Yellow&apos;[39m,
+      amount: [33m85.25[39m,
+      customerAddress: [32m&apos;505 Yellow Way, Sydney, Australia&apos;[39m,
+      currency: [32m&apos;AUD&apos;[39m,
+      status: [32m&apos;failed&apos;[39m,
+      date: [32m&apos;2024-04-18T11:00:00Z&apos;[39m,
+      description: [32m&apos;Refunded service&apos;[39m
+    }
+  ],
+  total: [33m77[39m,
+  page: [33m1[39m,
+  pageSize: [33m5[39m
+}
+data {
+  payments: [
+    {
+      id: [32m&apos;pay_134_1&apos;[39m,
+      customerName: [32m&apos;Alice Green&apos;[39m,
+      amount: [33m250[39m,
+      customerAddress: [32m&apos;101 Green St, Springfield, USA&apos;[39m,
+      currency: [32m&apos;USD&apos;[39m,
+      status: [32m&apos;completed&apos;[39m,
+      date: [32m&apos;2024-04-15T10:00:00Z&apos;[39m,
+      description: [32m&apos;Service payment&apos;[39m
+    },
+    {
+      id: [32m&apos;pay_134_2&apos;[39m,
+      customerName: [32m&apos;Bob Red&apos;[39m,
+      amount: [33m150.5[39m,
+      customerAddress: [32m&apos;202 Red Ave, Paris, France&apos;[39m,
+      currency: [32m&apos;EUR&apos;[39m,
+      status: [32m&apos;pending&apos;[39m,
+      date: [32m&apos;2024-04-15T11:00:00Z&apos;[39m,
+      description: [32m&apos;Product purchase&apos;[39m
+    },
+    {
+      id: [32m&apos;pay_134_3&apos;[39m,
+      customerName: [32m&apos;Eva White&apos;[39m,
+      amount: [33m120.75[39m,
+      customerAddress: [32m&apos;303 White Blvd, London, UK&apos;[39m,
+      currency: [32m&apos;GBP&apos;[39m,
+      status: [32m&apos;completed&apos;[39m,
+      date: [32m&apos;2024-04-16T09:30:00Z&apos;[39m,
+      description: [32m&apos;Annual fee&apos;[39m
+    },
+    {
+      id: [32m&apos;pay_134_4&apos;[39m,
+      customerName: [32m&apos;David Black&apos;[39m,
+      amount: [33m200[39m,
+      customerAddress: [32m&apos;404 Black Ln, Tokyo, Japan&apos;[39m,
+      currency: [32m&apos;JPY&apos;[39m,
+      status: [32m&apos;pending&apos;[39m,
+      date: [32m&apos;2024-04-17T10:00:00Z&apos;[39m,
+      description: [32m&apos;One-time payment&apos;[39m
+    },
+    {
+      id: [32m&apos;pay_134_5&apos;[39m,
+      customerName: [32m&apos;Fiona Yellow&apos;[39m,
+      amount: [33m85.25[39m,
+      customerAddress: [32m&apos;505 Yellow Way, Sydney, Australia&apos;[39m,
+      currency: [32m&apos;AUD&apos;[39m,
+      status: [32m&apos;failed&apos;[39m,
+      date: [32m&apos;2024-04-18T11:00:00Z&apos;[39m,
+      description: [32m&apos;Refunded service&apos;[39m
+    }
+  ],
+  total: [33m77[39m,
+  page: [33m1[39m,
+  pageSize: [33m5[39m
+}
+
+data [90mundefined[39m
+
+            </system-out>
+        </testcase>
+        <testcase classname="src/App.test.tsx" name="App - Step 6: Currency Filter &gt; should have a currency filter dropdown" time="0.004767792">
+            <system-out>
+data {
+  payments: [
+    {
+      id: [32m&apos;pay_134_1&apos;[39m,
+      customerName: [32m&apos;Alice Green&apos;[39m,
+      amount: [33m250[39m,
+      customerAddress: [32m&apos;101 Green St, Springfield, USA&apos;[39m,
+      currency: [32m&apos;USD&apos;[39m,
+      status: [32m&apos;completed&apos;[39m,
+      date: [32m&apos;2024-04-15T10:00:00Z&apos;[39m,
+      description: [32m&apos;Service payment&apos;[39m
+    },
+    {
+      id: [32m&apos;pay_134_2&apos;[39m,
+      customerName: [32m&apos;Bob Red&apos;[39m,
+      amount: [33m150.5[39m,
+      customerAddress: [32m&apos;202 Red Ave, Paris, France&apos;[39m,
+      currency: [32m&apos;EUR&apos;[39m,
+      status: [32m&apos;pending&apos;[39m,
+      date: [32m&apos;2024-04-15T11:00:00Z&apos;[39m,
+      description: [32m&apos;Product purchase&apos;[39m
+    },
+    {
+      id: [32m&apos;pay_134_3&apos;[39m,
+      customerName: [32m&apos;Eva White&apos;[39m,
+      amount: [33m120.75[39m,
+      customerAddress: [32m&apos;303 White Blvd, London, UK&apos;[39m,
+      currency: [32m&apos;GBP&apos;[39m,
+      status: [32m&apos;completed&apos;[39m,
+      date: [32m&apos;2024-04-16T09:30:00Z&apos;[39m,
+      description: [32m&apos;Annual fee&apos;[39m
+    },
+    {
+      id: [32m&apos;pay_134_4&apos;[39m,
+      customerName: [32m&apos;David Black&apos;[39m,
+      amount: [33m200[39m,
+      customerAddress: [32m&apos;404 Black Ln, Tokyo, Japan&apos;[39m,
+      currency: [32m&apos;JPY&apos;[39m,
+      status: [32m&apos;pending&apos;[39m,
+      date: [32m&apos;2024-04-17T10:00:00Z&apos;[39m,
+      description: [32m&apos;One-time payment&apos;[39m
+    },
+    {
+      id: [32m&apos;pay_134_5&apos;[39m,
+      customerName: [32m&apos;Fiona Yellow&apos;[39m,
+      amount: [33m85.25[39m,
+      customerAddress: [32m&apos;505 Yellow Way, Sydney, Australia&apos;[39m,
+      currency: [32m&apos;AUD&apos;[39m,
+      status: [32m&apos;failed&apos;[39m,
+      date: [32m&apos;2024-04-18T11:00:00Z&apos;[39m,
+      description: [32m&apos;Refunded service&apos;[39m
+    }
+  ],
+  total: [33m77[39m,
+  page: [33m1[39m,
+  pageSize: [33m5[39m
+}
+
+            </system-out>
+        </testcase>
+        <testcase classname="src/App.test.tsx" name="App - Step 6: Currency Filter &gt; should filter payments by currency when selected" time="0.00615175">
+            <system-out>
+data {
+  payments: [
+    {
+      id: [32m&apos;pay_134_1&apos;[39m,
+      customerName: [32m&apos;Alice Green&apos;[39m,
+      amount: [33m250[39m,
+      customerAddress: [32m&apos;101 Green St, Springfield, USA&apos;[39m,
+      currency: [32m&apos;USD&apos;[39m,
+      status: [32m&apos;completed&apos;[39m,
+      date: [32m&apos;2024-04-15T10:00:00Z&apos;[39m,
+      description: [32m&apos;Service payment&apos;[39m
+    },
+    {
+      id: [32m&apos;pay_134_2&apos;[39m,
+      customerName: [32m&apos;Bob Red&apos;[39m,
+      amount: [33m150.5[39m,
+      customerAddress: [32m&apos;202 Red Ave, Paris, France&apos;[39m,
+      currency: [32m&apos;EUR&apos;[39m,
+      status: [32m&apos;pending&apos;[39m,
+      date: [32m&apos;2024-04-15T11:00:00Z&apos;[39m,
+      description: [32m&apos;Product purchase&apos;[39m
+    },
+    {
+      id: [32m&apos;pay_134_3&apos;[39m,
+      customerName: [32m&apos;Eva White&apos;[39m,
+      amount: [33m120.75[39m,
+      customerAddress: [32m&apos;303 White Blvd, London, UK&apos;[39m,
+      currency: [32m&apos;GBP&apos;[39m,
+      status: [32m&apos;completed&apos;[39m,
+      date: [32m&apos;2024-04-16T09:30:00Z&apos;[39m,
+      description: [32m&apos;Annual fee&apos;[39m
+    },
+    {
+      id: [32m&apos;pay_134_4&apos;[39m,
+      customerName: [32m&apos;David Black&apos;[39m,
+      amount: [33m200[39m,
+      customerAddress: [32m&apos;404 Black Ln, Tokyo, Japan&apos;[39m,
+      currency: [32m&apos;JPY&apos;[39m,
+      status: [32m&apos;pending&apos;[39m,
+      date: [32m&apos;2024-04-17T10:00:00Z&apos;[39m,
+      description: [32m&apos;One-time payment&apos;[39m
+    },
+    {
+      id: [32m&apos;pay_134_5&apos;[39m,
+      customerName: [32m&apos;Fiona Yellow&apos;[39m,
+      amount: [33m85.25[39m,
+      customerAddress: [32m&apos;505 Yellow Way, Sydney, Australia&apos;[39m,
+      currency: [32m&apos;AUD&apos;[39m,
+      status: [32m&apos;failed&apos;[39m,
+      date: [32m&apos;2024-04-18T11:00:00Z&apos;[39m,
+      description: [32m&apos;Refunded service&apos;[39m
+    }
+  ],
+  total: [33m77[39m,
+  page: [33m1[39m,
+  pageSize: [33m5[39m
+}
+data {
+  payments: [
+    {
+      id: [32m&apos;pay_134_1&apos;[39m,
+      customerName: [32m&apos;Alice Green&apos;[39m,
+      amount: [33m250[39m,
+      customerAddress: [32m&apos;101 Green St, Springfield, USA&apos;[39m,
+      currency: [32m&apos;USD&apos;[39m,
+      status: [32m&apos;completed&apos;[39m,
+      date: [32m&apos;2024-04-15T10:00:00Z&apos;[39m,
+      description: [32m&apos;Service payment&apos;[39m
+    },
+    {
+      id: [32m&apos;pay_134_2&apos;[39m,
+      customerName: [32m&apos;Bob Red&apos;[39m,
+      amount: [33m150.5[39m,
+      customerAddress: [32m&apos;202 Red Ave, Paris, France&apos;[39m,
+      currency: [32m&apos;EUR&apos;[39m,
+      status: [32m&apos;pending&apos;[39m,
+      date: [32m&apos;2024-04-15T11:00:00Z&apos;[39m,
+      description: [32m&apos;Product purchase&apos;[39m
+    },
+    {
+      id: [32m&apos;pay_134_3&apos;[39m,
+      customerName: [32m&apos;Eva White&apos;[39m,
+      amount: [33m120.75[39m,
+      customerAddress: [32m&apos;303 White Blvd, London, UK&apos;[39m,
+      currency: [32m&apos;GBP&apos;[39m,
+      status: [32m&apos;completed&apos;[39m,
+      date: [32m&apos;2024-04-16T09:30:00Z&apos;[39m,
+      description: [32m&apos;Annual fee&apos;[39m
+    },
+    {
+      id: [32m&apos;pay_134_4&apos;[39m,
+      customerName: [32m&apos;David Black&apos;[39m,
+      amount: [33m200[39m,
+      customerAddress: [32m&apos;404 Black Ln, Tokyo, Japan&apos;[39m,
+      currency: [32m&apos;JPY&apos;[39m,
+      status: [32m&apos;pending&apos;[39m,
+      date: [32m&apos;2024-04-17T10:00:00Z&apos;[39m,
+      description: [32m&apos;One-time payment&apos;[39m
+    },
+    {
+      id: [32m&apos;pay_134_5&apos;[39m,
+      customerName: [32m&apos;Fiona Yellow&apos;[39m,
+      amount: [33m85.25[39m,
+      customerAddress: [32m&apos;505 Yellow Way, Sydney, Australia&apos;[39m,
+      currency: [32m&apos;AUD&apos;[39m,
+      status: [32m&apos;failed&apos;[39m,
+      date: [32m&apos;2024-04-18T11:00:00Z&apos;[39m,
+      description: [32m&apos;Refunded service&apos;[39m
+    }
+  ],
+  total: [33m77[39m,
+  page: [33m1[39m,
+  pageSize: [33m5[39m
+}
+
+            </system-out>
+        </testcase>
+        <testcase classname="src/App.test.tsx" name="App - Step 7: Combined Currency and Payment ID Filter &gt; should filter by both currency and payment ID" time="0.010828625">
+            <system-out>
+data {
+  payments: [
+    {
+      id: [32m&apos;pay_134_1&apos;[39m,
+      customerName: [32m&apos;Alice Green&apos;[39m,
+      amount: [33m250[39m,
+      customerAddress: [32m&apos;101 Green St, Springfield, USA&apos;[39m,
+      currency: [32m&apos;USD&apos;[39m,
+      status: [32m&apos;completed&apos;[39m,
+      date: [32m&apos;2024-04-15T10:00:00Z&apos;[39m,
+      description: [32m&apos;Service payment&apos;[39m
+    },
+    {
+      id: [32m&apos;pay_134_2&apos;[39m,
+      customerName: [32m&apos;Bob Red&apos;[39m,
+      amount: [33m150.5[39m,
+      customerAddress: [32m&apos;202 Red Ave, Paris, France&apos;[39m,
+      currency: [32m&apos;EUR&apos;[39m,
+      status: [32m&apos;pending&apos;[39m,
+      date: [32m&apos;2024-04-15T11:00:00Z&apos;[39m,
+      description: [32m&apos;Product purchase&apos;[39m
+    },
+    {
+      id: [32m&apos;pay_134_3&apos;[39m,
+      customerName: [32m&apos;Eva White&apos;[39m,
+      amount: [33m120.75[39m,
+      customerAddress: [32m&apos;303 White Blvd, London, UK&apos;[39m,
+      currency: [32m&apos;GBP&apos;[39m,
+      status: [32m&apos;completed&apos;[39m,
+      date: [32m&apos;2024-04-16T09:30:00Z&apos;[39m,
+      description: [32m&apos;Annual fee&apos;[39m
+    },
+    {
+      id: [32m&apos;pay_134_4&apos;[39m,
+      customerName: [32m&apos;David Black&apos;[39m,
+      amount: [33m200[39m,
+      customerAddress: [32m&apos;404 Black Ln, Tokyo, Japan&apos;[39m,
+      currency: [32m&apos;JPY&apos;[39m,
+      status: [32m&apos;pending&apos;[39m,
+      date: [32m&apos;2024-04-17T10:00:00Z&apos;[39m,
+      description: [32m&apos;One-time payment&apos;[39m
+    },
+    {
+      id: [32m&apos;pay_134_5&apos;[39m,
+      customerName: [32m&apos;Fiona Yellow&apos;[39m,
+      amount: [33m85.25[39m,
+      customerAddress: [32m&apos;505 Yellow Way, Sydney, Australia&apos;[39m,
+      currency: [32m&apos;AUD&apos;[39m,
+      status: [32m&apos;failed&apos;[39m,
+      date: [32m&apos;2024-04-18T11:00:00Z&apos;[39m,
+      description: [32m&apos;Refunded service&apos;[39m
+    }
+  ],
+  total: [33m77[39m,
+  page: [33m1[39m,
+  pageSize: [33m5[39m
+}
+data {
+  payments: [
+    {
+      id: [32m&apos;pay_134_1&apos;[39m,
+      customerName: [32m&apos;Alice Green&apos;[39m,
+      amount: [33m250[39m,
+      customerAddress: [32m&apos;101 Green St, Springfield, USA&apos;[39m,
+      currency: [32m&apos;USD&apos;[39m,
+      status: [32m&apos;completed&apos;[39m,
+      date: [32m&apos;2024-04-15T10:00:00Z&apos;[39m,
+      description: [32m&apos;Service payment&apos;[39m
+    },
+    {
+      id: [32m&apos;pay_134_2&apos;[39m,
+      customerName: [32m&apos;Bob Red&apos;[39m,
+      amount: [33m150.5[39m,
+      customerAddress: [32m&apos;202 Red Ave, Paris, France&apos;[39m,
+      currency: [32m&apos;EUR&apos;[39m,
+      status: [32m&apos;pending&apos;[39m,
+      date: [32m&apos;2024-04-15T11:00:00Z&apos;[39m,
+      description: [32m&apos;Product purchase&apos;[39m
+    },
+    {
+      id: [32m&apos;pay_134_3&apos;[39m,
+      customerName: [32m&apos;Eva White&apos;[39m,
+      amount: [33m120.75[39m,
+      customerAddress: [32m&apos;303 White Blvd, London, UK&apos;[39m,
+      currency: [32m&apos;GBP&apos;[39m,
+      status: [32m&apos;completed&apos;[39m,
+      date: [32m&apos;2024-04-16T09:30:00Z&apos;[39m,
+      description: [32m&apos;Annual fee&apos;[39m
+    },
+    {
+      id: [32m&apos;pay_134_4&apos;[39m,
+      customerName: [32m&apos;David Black&apos;[39m,
+      amount: [33m200[39m,
+      customerAddress: [32m&apos;404 Black Ln, Tokyo, Japan&apos;[39m,
+      currency: [32m&apos;JPY&apos;[39m,
+      status: [32m&apos;pending&apos;[39m,
+      date: [32m&apos;2024-04-17T10:00:00Z&apos;[39m,
+      description: [32m&apos;One-time payment&apos;[39m
+    },
+    {
+      id: [32m&apos;pay_134_5&apos;[39m,
+      customerName: [32m&apos;Fiona Yellow&apos;[39m,
+      amount: [33m85.25[39m,
+      customerAddress: [32m&apos;505 Yellow Way, Sydney, Australia&apos;[39m,
+      currency: [32m&apos;AUD&apos;[39m,
+      status: [32m&apos;failed&apos;[39m,
+      date: [32m&apos;2024-04-18T11:00:00Z&apos;[39m,
+      description: [32m&apos;Refunded service&apos;[39m
+    }
+  ],
+  total: [33m77[39m,
+  page: [33m1[39m,
+  pageSize: [33m5[39m
+}
+data {
+  payments: [
+    {
+      id: [32m&apos;pay_134_1&apos;[39m,
+      customerName: [32m&apos;Alice Green&apos;[39m,
+      amount: [33m250[39m,
+      customerAddress: [32m&apos;101 Green St, Springfield, USA&apos;[39m,
+      currency: [32m&apos;USD&apos;[39m,
+      status: [32m&apos;completed&apos;[39m,
+      date: [32m&apos;2024-04-15T10:00:00Z&apos;[39m,
+      description: [32m&apos;Service payment&apos;[39m
+    },
+    {
+      id: [32m&apos;pay_134_2&apos;[39m,
+      customerName: [32m&apos;Bob Red&apos;[39m,
+      amount: [33m150.5[39m,
+      customerAddress: [32m&apos;202 Red Ave, Paris, France&apos;[39m,
+      currency: [32m&apos;EUR&apos;[39m,
+      status: [32m&apos;pending&apos;[39m,
+      date: [32m&apos;2024-04-15T11:00:00Z&apos;[39m,
+      description: [32m&apos;Product purchase&apos;[39m
+    },
+    {
+      id: [32m&apos;pay_134_3&apos;[39m,
+      customerName: [32m&apos;Eva White&apos;[39m,
+      amount: [33m120.75[39m,
+      customerAddress: [32m&apos;303 White Blvd, London, UK&apos;[39m,
+      currency: [32m&apos;GBP&apos;[39m,
+      status: [32m&apos;completed&apos;[39m,
+      date: [32m&apos;2024-04-16T09:30:00Z&apos;[39m,
+      description: [32m&apos;Annual fee&apos;[39m
+    },
+    {
+      id: [32m&apos;pay_134_4&apos;[39m,
+      customerName: [32m&apos;David Black&apos;[39m,
+      amount: [33m200[39m,
+      customerAddress: [32m&apos;404 Black Ln, Tokyo, Japan&apos;[39m,
+      currency: [32m&apos;JPY&apos;[39m,
+      status: [32m&apos;pending&apos;[39m,
+      date: [32m&apos;2024-04-17T10:00:00Z&apos;[39m,
+      description: [32m&apos;One-time payment&apos;[39m
+    },
+    {
+      id: [32m&apos;pay_134_5&apos;[39m,
+      customerName: [32m&apos;Fiona Yellow&apos;[39m,
+      amount: [33m85.25[39m,
+      customerAddress: [32m&apos;505 Yellow Way, Sydney, Australia&apos;[39m,
+      currency: [32m&apos;AUD&apos;[39m,
+      status: [32m&apos;failed&apos;[39m,
+      date: [32m&apos;2024-04-18T11:00:00Z&apos;[39m,
+      description: [32m&apos;Refunded service&apos;[39m
+    }
+  ],
+  total: [33m77[39m,
+  page: [33m1[39m,
+  pageSize: [33m5[39m
+}
+data {
+  payments: [
+    {
+      id: [32m&apos;pay_134_1&apos;[39m,
+      customerName: [32m&apos;Alice Green&apos;[39m,
+      amount: [33m250[39m,
+      customerAddress: [32m&apos;101 Green St, Springfield, USA&apos;[39m,
+      currency: [32m&apos;USD&apos;[39m,
+      status: [32m&apos;completed&apos;[39m,
+      date: [32m&apos;2024-04-15T10:00:00Z&apos;[39m,
+      description: [32m&apos;Service payment&apos;[39m
+    },
+    {
+      id: [32m&apos;pay_134_2&apos;[39m,
+      customerName: [32m&apos;Bob Red&apos;[39m,
+      amount: [33m150.5[39m,
+      customerAddress: [32m&apos;202 Red Ave, Paris, France&apos;[39m,
+      currency: [32m&apos;EUR&apos;[39m,
+      status: [32m&apos;pending&apos;[39m,
+      date: [32m&apos;2024-04-15T11:00:00Z&apos;[39m,
+      description: [32m&apos;Product purchase&apos;[39m
+    },
+    {
+      id: [32m&apos;pay_134_3&apos;[39m,
+      customerName: [32m&apos;Eva White&apos;[39m,
+      amount: [33m120.75[39m,
+      customerAddress: [32m&apos;303 White Blvd, London, UK&apos;[39m,
+      currency: [32m&apos;GBP&apos;[39m,
+      status: [32m&apos;completed&apos;[39m,
+      date: [32m&apos;2024-04-16T09:30:00Z&apos;[39m,
+      description: [32m&apos;Annual fee&apos;[39m
+    },
+    {
+      id: [32m&apos;pay_134_4&apos;[39m,
+      customerName: [32m&apos;David Black&apos;[39m,
+      amount: [33m200[39m,
+      customerAddress: [32m&apos;404 Black Ln, Tokyo, Japan&apos;[39m,
+      currency: [32m&apos;JPY&apos;[39m,
+      status: [32m&apos;pending&apos;[39m,
+      date: [32m&apos;2024-04-17T10:00:00Z&apos;[39m,
+      description: [32m&apos;One-time payment&apos;[39m
+    },
+    {
+      id: [32m&apos;pay_134_5&apos;[39m,
+      customerName: [32m&apos;Fiona Yellow&apos;[39m,
+      amount: [33m85.25[39m,
+      customerAddress: [32m&apos;505 Yellow Way, Sydney, Australia&apos;[39m,
+      currency: [32m&apos;AUD&apos;[39m,
+      status: [32m&apos;failed&apos;[39m,
+      date: [32m&apos;2024-04-18T11:00:00Z&apos;[39m,
+      description: [32m&apos;Refunded service&apos;[39m
+    }
+  ],
+  total: [33m77[39m,
+  page: [33m1[39m,
+  pageSize: [33m5[39m
+}
+
+            </system-out>
+        </testcase>
+        <testcase classname="src/App.test.tsx" name="App - Step 8: Pagination &gt; should display pagination controls" time="0.010804">
+            <system-out>
+data {
+  payments: [
+    {
+      id: [32m&apos;pay_134_1&apos;[39m,
+      customerName: [32m&apos;Alice Green&apos;[39m,
+      amount: [33m250[39m,
+      customerAddress: [32m&apos;101 Green St, Springfield, USA&apos;[39m,
+      currency: [32m&apos;USD&apos;[39m,
+      status: [32m&apos;completed&apos;[39m,
+      date: [32m&apos;2024-04-15T10:00:00Z&apos;[39m,
+      description: [32m&apos;Service payment&apos;[39m
+    },
+    {
+      id: [32m&apos;pay_134_2&apos;[39m,
+      customerName: [32m&apos;Bob Red&apos;[39m,
+      amount: [33m150.5[39m,
+      customerAddress: [32m&apos;202 Red Ave, Paris, France&apos;[39m,
+      currency: [32m&apos;EUR&apos;[39m,
+      status: [32m&apos;pending&apos;[39m,
+      date: [32m&apos;2024-04-15T11:00:00Z&apos;[39m,
+      description: [32m&apos;Product purchase&apos;[39m
+    },
+    {
+      id: [32m&apos;pay_134_3&apos;[39m,
+      customerName: [32m&apos;Eva White&apos;[39m,
+      amount: [33m120.75[39m,
+      customerAddress: [32m&apos;303 White Blvd, London, UK&apos;[39m,
+      currency: [32m&apos;GBP&apos;[39m,
+      status: [32m&apos;completed&apos;[39m,
+      date: [32m&apos;2024-04-16T09:30:00Z&apos;[39m,
+      description: [32m&apos;Annual fee&apos;[39m
+    },
+    {
+      id: [32m&apos;pay_134_4&apos;[39m,
+      customerName: [32m&apos;David Black&apos;[39m,
+      amount: [33m200[39m,
+      customerAddress: [32m&apos;404 Black Ln, Tokyo, Japan&apos;[39m,
+      currency: [32m&apos;JPY&apos;[39m,
+      status: [32m&apos;pending&apos;[39m,
+      date: [32m&apos;2024-04-17T10:00:00Z&apos;[39m,
+      description: [32m&apos;One-time payment&apos;[39m
+    },
+    {
+      id: [32m&apos;pay_134_5&apos;[39m,
+      customerName: [32m&apos;Fiona Yellow&apos;[39m,
+      amount: [33m85.25[39m,
+      customerAddress: [32m&apos;505 Yellow Way, Sydney, Australia&apos;[39m,
+      currency: [32m&apos;AUD&apos;[39m,
+      status: [32m&apos;failed&apos;[39m,
+      date: [32m&apos;2024-04-18T11:00:00Z&apos;[39m,
+      description: [32m&apos;Refunded service&apos;[39m
+    }
+  ],
+  total: [33m77[39m,
+  page: [33m1[39m,
+  pageSize: [33m5[39m
+}
+
+            </system-out>
+        </testcase>
+        <testcase classname="src/App.test.tsx" name="App - Step 8: Pagination &gt; should disable previous button on first page" time="0.009726958">
+            <system-out>
+data {
+  payments: [
+    {
+      id: [32m&apos;pay_134_1&apos;[39m,
+      customerName: [32m&apos;Alice Green&apos;[39m,
+      amount: [33m250[39m,
+      customerAddress: [32m&apos;101 Green St, Springfield, USA&apos;[39m,
+      currency: [32m&apos;USD&apos;[39m,
+      status: [32m&apos;completed&apos;[39m,
+      date: [32m&apos;2024-04-15T10:00:00Z&apos;[39m,
+      description: [32m&apos;Service payment&apos;[39m
+    },
+    {
+      id: [32m&apos;pay_134_2&apos;[39m,
+      customerName: [32m&apos;Bob Red&apos;[39m,
+      amount: [33m150.5[39m,
+      customerAddress: [32m&apos;202 Red Ave, Paris, France&apos;[39m,
+      currency: [32m&apos;EUR&apos;[39m,
+      status: [32m&apos;pending&apos;[39m,
+      date: [32m&apos;2024-04-15T11:00:00Z&apos;[39m,
+      description: [32m&apos;Product purchase&apos;[39m
+    },
+    {
+      id: [32m&apos;pay_134_3&apos;[39m,
+      customerName: [32m&apos;Eva White&apos;[39m,
+      amount: [33m120.75[39m,
+      customerAddress: [32m&apos;303 White Blvd, London, UK&apos;[39m,
+      currency: [32m&apos;GBP&apos;[39m,
+      status: [32m&apos;completed&apos;[39m,
+      date: [32m&apos;2024-04-16T09:30:00Z&apos;[39m,
+      description: [32m&apos;Annual fee&apos;[39m
+    },
+    {
+      id: [32m&apos;pay_134_4&apos;[39m,
+      customerName: [32m&apos;David Black&apos;[39m,
+      amount: [33m200[39m,
+      customerAddress: [32m&apos;404 Black Ln, Tokyo, Japan&apos;[39m,
+      currency: [32m&apos;JPY&apos;[39m,
+      status: [32m&apos;pending&apos;[39m,
+      date: [32m&apos;2024-04-17T10:00:00Z&apos;[39m,
+      description: [32m&apos;One-time payment&apos;[39m
+    },
+    {
+      id: [32m&apos;pay_134_5&apos;[39m,
+      customerName: [32m&apos;Fiona Yellow&apos;[39m,
+      amount: [33m85.25[39m,
+      customerAddress: [32m&apos;505 Yellow Way, Sydney, Australia&apos;[39m,
+      currency: [32m&apos;AUD&apos;[39m,
+      status: [32m&apos;failed&apos;[39m,
+      date: [32m&apos;2024-04-18T11:00:00Z&apos;[39m,
+      description: [32m&apos;Refunded service&apos;[39m
+    }
+  ],
+  total: [33m77[39m,
+  page: [33m1[39m,
+  pageSize: [33m5[39m
+}
+
+            </system-out>
+        </testcase>
+    </testsuite>
+    <testsuite name="src/components/__tests__/PaymentsPage.test.tsx" timestamp="2026-06-12T20:30:34.667Z" hostname="Michaels-Macbook-Air.local" tests="4" failures="0" errors="0" skipped="0" time="0.122071958">
+        <testcase classname="src/components/__tests__/PaymentsPage.test.tsx" name="PaymentsPage - Error message &gt; does not render the error message when there is no error" time="0.055274166">
+            <system-out>
+data [90mundefined[39m
+
+            </system-out>
+            <system-err>
+In HTML, &lt;div&gt; cannot be a child of &lt;tr&gt;.
 This will cause a hydration error.
 
   &lt;QueryClientProvider client={{}}&gt;
@@ -29,694 +1700,326 @@ This will cause a hydration error.
           &lt;form&gt;
           &lt;styled.div&gt;
             &lt;div className=&quot;sc-kNOymR ...&quot;&gt;
-              &lt;PaymentsTable payments={[...]}&gt;
+              &lt;PaymentsTable isLoading={true} payments={[...]}&gt;
                 &lt;styled.table&gt;
-&gt;                 &lt;table className=&quot;sc-dYwGCk eULYsB&quot;&gt;
+                  &lt;table className=&quot;sc-dYwGCk ...&quot;&gt;
                     &lt;styled.thead&gt;
-                    &lt;styled.tr&gt;
-&gt;                     &lt;tr className=&quot;sc-eqYatC jimWgY&quot;&gt;
-                    ...
+                    &lt;styled.tbody&gt;
+                      &lt;tbody className=&quot;sc-jaXbil ...&quot;&gt;
+                        &lt;styled.tr&gt;
+&gt;                         &lt;tr className=&quot;sc-eqYatC jimWgY&quot;&gt;
+                            &lt;styled.div&gt;
+&gt;                             &lt;div className=&quot;sc-kvnevz gvKGar&quot;&gt;
+              ...
 
-&lt;table&gt; cannot contain a nested &lt;tr&gt;.
+&lt;tr&gt; cannot contain a nested &lt;div&gt;.
 See this log for the ancestor stack trace.
 
             </system-err>
-            <failure message="expected &apos;EUR&apos; to be &apos;USD&apos; // Object.is equality
-
-Ignored nodes: comments, script, style
-[36m&lt;html&gt;[39m
-  [36m&lt;head /&gt;[39m
-  [36m&lt;body&gt;[39m
-    [36m&lt;div&gt;[39m
-      [36m&lt;div[39m
-        [33mclass[39m=[32m&quot;sc-bRKDuR jKQypZ&quot;[39m
-      [36m&gt;[39m
-        [36m&lt;form[39m
-          [33mrole[39m=[32m&quot;search&quot;[39m
-        [36m&gt;[39m
-          [36m&lt;div[39m
-            [33mclass[39m=[32m&quot;sc-ggWZvA bgfZcS&quot;[39m
-          [36m&gt;[39m
-            [36m&lt;input[39m
-              [33maria-label[39m=[32m&quot;Search payments&quot;[39m
-              [33mclass[39m=[32m&quot;sc-dTvVRJ fpvSvd&quot;[39m
-              [33mplaceholder[39m=[32m&quot;Enter payment ID&quot;[39m
-              [33mvalue[39m=[32m&quot;&quot;[39m
-            [36m/&gt;[39m
-            [36m&lt;select[39m
-              [33maria-label[39m=[32m&quot;Filter by currency&quot;[39m
-              [33mclass[39m=[32m&quot;sc-jwTyAe jlToPj&quot;[39m
-            [36m&gt;[39m
-              [36m&lt;option[39m
-                [33mvalue[39m=[32m&quot;&quot;[39m
-              [36m&gt;[39m
-                [0mCurrencies[0m
-              [36m&lt;/option&gt;[39m
-              [36m&lt;option[39m
-                [33mvalue[39m=[32m&quot;USD&quot;[39m
-              [36m&gt;[39m
-                [0mUSD[0m
-              [36m&lt;/option&gt;[39m
-              [36m&lt;option[39m
-                [33mvalue[39m=[32m&quot;EUR&quot;[39m
-              [36m&gt;[39m
-                [0mEUR[0m
-              [36m&lt;/option&gt;[39m
-              [36m&lt;option[39m
-                [33mvalue[39m=[32m&quot;GBP&quot;[39m
-              [36m&gt;[39m
-                [0mGBP[0m
-              [36m&lt;/option&gt;[39m
-              [36m&lt;option[39m
-                [33mvalue[39m=[32m&quot;AUD&quot;[39m
-              [36m&gt;[39m
-                [0mAUD[0m
-              [36m&lt;/option&gt;[39m
-              [36m&lt;option[39m
-                [33mvalue[39m=[32m&quot;CAD&quot;[39m
-              [36m&gt;[39m
-                [0mCAD[0m
-              [36m&lt;/option&gt;[39m
-              [36m&lt;option[39m
-                [33mvalue[39m=[32m&quot;ZAR&quot;[39m
-              [36m&gt;[39m
-                [0mZAR[0m
-              [36m&lt;/option&gt;[39m
-              [36m&lt;option[39m
-                [33mvalue[39m=[32m&quot;JPY&quot;[39m
-              [36m&gt;[39m
-                [0mJPY[0m
-              [36m&lt;/option&gt;[39m
-              [36m&lt;option[39m
-                [33mvalue[39m=[32m&quot;CZK&quot;[39m
-              [36m&gt;[39m
-                [0mCZK[0m
-              [36m&lt;/option&gt;[39m
-            [36m&lt;/select&gt;[39m
-            [36m&lt;button[39m
-              [33mclass[39m=[32m&quot;sc-hjsuWn dbdxIj&quot;[39m
-              [33mtype[39m=[32m&quot;submit&quot;[39m
-            [36m&gt;[39m
-              [0mSearch[0m
-            [36m&lt;/button&gt;[39m
-            [36m&lt;button[39m
-              [33mclass[39m=[32m&quot;sc-jJLAfE fKjiaU&quot;[39m
-            [36m&gt;[39m
-              [0mClear Filters[0m
-            [36m&lt;/button&gt;[39m
-          [36m&lt;/div&gt;[39m
-        [36m&lt;/form&gt;[39m
-        [36m&lt;div[39m
-          [33mclass[39m=[32m&quot;sc-kNOymR ibVggx&quot;[39m
-        [36m&gt;[39m
-          [36m&lt;table[39m
-            [33mclass[39m=[32m&quot;sc-dYwGCk eULYsB&quot;[39m
-          [36m&gt;[39m
-            [36m&lt;thead[39m
-              [33mclass[39m=[32m&quot;sc-gGKoUb hOCBLK&quot;[39m
-            [36m&gt;[39m
-              [36m&lt;tr[39m
-                [33mclass[39m=[32m&quot;sc-hwddKA dZtaYe&quot;[39m
-              [36m&gt;[39m
-                [36m&lt;th[39m
-                  [33mclass[39m=[32m&quot;sc-lgpSej ZfqIb&quot;[39m
-                [36m&gt;[39m
-                  [0mPayment ID[0m
-                [36m&lt;/th&gt;[39m
-                [36m&lt;th[39m
-                  [33mclass[39m=[32m&quot;sc-lgpSej ZfqIb&quot;[39m
-                [36m&gt;[39m
-                  [0mDate[0m
-                [36m&lt;/th&gt;[39m
-                [36m&lt;th[39m
-                  [33mclass[39m=[32m&quot;sc-lgpSej ZfqIb&quot;[39m
-                [36m&gt;[39m
-                  [0mAmount[0m
-                [36m&lt;/th&gt;[39m
-                [36m&lt;th[39m
-                  [33mclass[39m=[32m&quot;sc-lgpSej ZfqIb&quot;[39m
-                [36m&gt;[39m
-                  [0mCustomer[0m
-                [36m&lt;/th&gt;[39m
-                [36m&lt;th[39m
-                  [33mclass[39m=[32m&quot;sc-lgpSej ZfqIb&quot;[39m
-                [36m&gt;[39m
-                  [0mCurrency[0m
-                [36m&lt;/th&gt;[39m
-                [36m&lt;th[39m
-                  [33mclass[39m=[32m&quot;sc-lgpSej ZfqIb&quot;[39m
-                [36m&gt;[39m
-                  [0mStatus[0m
-                [36m&lt;/th&gt;[39m
-              [36m&lt;/tr&gt;[39m
-            [36m&lt;/thead&gt;[39m
-            [36m&lt;tr[39m
-              [33mclass[39m=[32m&quot;sc-eqYatC jimWgY&quot;[39m
-            [36m&gt;[39m
-              [36m&lt;td[39m
-                [33mclass[39m=[32m&quot;sc-kcLKEh ghzkgo&quot;[39m
-              [36m&gt;[39m
-                [0mpay_134_1[0m
-              [36m&lt;/td&gt;[39m
-              [36m&lt;td[39m
-                [33mclass[39m=[32m&quot;sc-kcLKEh ghzkgo&quot;[39m
-              [36m&gt;[39m
-                [0m2024-04-15T10:00:00Z[0m
-              [36m&lt;/td&gt;[39m
-              [36m&lt;td[39m
-                [33mclass[39m=[32m&quot;sc-kcLKEh ghzkgo&quot;[39m
-              [36m&gt;[39m
-                [0m250[0m
-              [36m&lt;/td&gt;[39m
-              [36m&lt;td[39m
-                [33mclass[39m=[32m&quot;sc-kcLKEh ghzkgo&quot;[39m
-              [36m&gt;[39m
-                [0mAlice Green[0m
-              [36m&lt;/td&gt;[39m
-              [36m&lt;td[39m
-                [33mclass[39m=[32m&quot;sc-kcLKEh ghzkgo&quot;[39m
-              [36m&gt;[39m
-                [0mUSD[0m
-              [36m&lt;/td&gt;[39m
-              [36m&lt;td[39m
-                [33mclass[39m=[32m&quot;sc-kcLKEh ghzkgo&quot;[39m
-              [36m&gt;[39m
-                [36m&lt;span[39m
-                  [33mclass[39m=[32m&quot;sc-dntSTA ilNIKZ&quot;[39m
-                  [33mstatus[39m=[32m&quot;completed&quot;[39m
-                [36m&gt;[39m
-                  [0mcompleted[0m
-                [36m&lt;/span&gt;[39m
-              [36m&lt;/td&gt;[39m
-            [36m&lt;/tr&gt;[39m
-            [36m&lt;tr[39m
-              [33mclass[39m=[32m&quot;sc-eqYatC jimWgY&quot;[39m
-            [36m&gt;[39m
-              [36m&lt;td[39m
-                [33mclass[39m=[32m&quot;sc-kcLKEh ghzkgo&quot;[39m
-              [36m&gt;[39m
-                [0mpay_134_2[0m
-              [36m&lt;/td&gt;[39m
-              [36m&lt;td[39m
-                [33mclass[39m=[32m&quot;sc-kcLKEh ghzkgo&quot;[39m
-              [36m&gt;[39m
-                [0m2024-04-15T11:00:00Z[0m
-              [36m&lt;/td&gt;[39m
-              [36m&lt;td[39m
-                [33mclass[39m=[32m&quot;sc-kcLKEh ghzkgo&quot;[39m
-              [36m&gt;[39m
-                [0m150.5[0m
-              [36m&lt;/td&gt;[39m
-              [36m&lt;td[39m
-                [33mclass[39m=[32m&quot;sc-kcLKEh ghzkgo&quot;[39m
-              [36m&gt;[39m
-                [0mBob Red[0m
-              [36m&lt;/td&gt;[39m
-              [36m&lt;td[39m
-                [33mclass[39m=[32m&quot;sc-kcLKEh ghzkgo&quot;[39m
-              [36m&gt;[39m
-                [0mEUR[0m
-              [36m&lt;/td&gt;[39m
-              [36m&lt;td[39m
-                [33mclass[39m=[32m&quot;sc-kcLKEh ghzkgo&quot;[39m
-              [36m&gt;[39m
-                [36m&lt;span[39m
-                  [33mclass[39m=[32m&quot;sc-dntSTA khJXFg&quot;[39m
-                  [33mstatus[39m=[32m&quot;pending&quot;[39m
-                [36m&gt;[39m
-                  [0mpending[0m
-                [36m&lt;/span&gt;[39m
-              [36m&lt;/td&gt;[39m
-            [36m&lt;/tr&gt;[39m
-            [36m&lt;tr[39m
-              [33mclass[39m=[32m&quot;sc-eqYatC jimWgY&quot;[39m
-            [36m&gt;[39m
-              [36m&lt;td[39m
-                [33mclass[39m=[32m&quot;sc-kcLKEh ghzkgo&quot;[39m
-              [36m&gt;[39m
-                [0mpay_134_3[0m
-              [36m&lt;/td&gt;[39m
-              [36m&lt;td[39m
-                [33mclass[39m=[32m&quot;sc-kcLKEh ghzkgo&quot;[39m
-              [36m&gt;[39m
-                [0m2024-04-16T09:30:00Z[0m
-              [36m&lt;/td&gt;[39m
-              [36m&lt;td[39m
-                [33mclass[39m=[32m&quot;sc-kcLKEh ghzkgo&quot;[39m
-              [36m&gt;[39m
-                [0m120.75[0m
-              [36m&lt;/td&gt;[39m
-              [36m&lt;td[39m
-                [33mclass[39m=[32m&quot;sc-kcLKEh ghzkgo&quot;[39m
-              [36m&gt;[39m
-                [0mEva White[0m
-              [36m&lt;/td&gt;[39m
-              [36m&lt;td[39m
-                [33mclass[39m=[32m&quot;sc-kcLKEh ghzkgo&quot;[39m
-              [36m&gt;[39m
-                [0mGBP[0m
-              [36m&lt;/td&gt;[39m
-              [36m&lt;td[39m
-                [33mclass[39m=[32m&quot;sc-kcLKEh ghzkgo&quot;[39m
-              [36m&gt;[39m
-                [36m&lt;span[39m
-                  [33mclass[39m=[32m&quot;sc-dntSTA ilNIKZ&quot;[39m
-                  [33mstatus[39m=[32m&quot;completed&quot;[39m
-                [36m&gt;[39m
-                  [0mcompleted[0m
-                [36m&lt;/span&gt;[39m
-              [36m&lt;/td&gt;[39m
-            [36m&lt;/tr&gt;[39m
-            [36m&lt;tr[39m
-              [33mclass[39m=[32m&quot;sc-eqYatC jimWgY&quot;[39m
-            [36m&gt;[39m
-              [36m&lt;td[39m
-                [33mclass[39m=[32m&quot;sc-kcLKEh ghzkgo&quot;[39m
-              [36m&gt;[39m
-                [0mpay_134_4[0m
-              [36m&lt;/td&gt;[39m
-              [36m&lt;td[39m
-                [33mclass[39m=[32m&quot;sc-kcLKEh ghzkgo&quot;[39m
-              [36m&gt;[39m
-                [0m2024-04-17T10:00:00Z[0m
-              [36m&lt;/td&gt;[39m
-              [36m&lt;td[39m
-                [33mclass[39m=[32m&quot;sc-kcLKEh ghzkgo&quot;[39m
-              [36m&gt;[39m
-                [0m200[0m
-              [36m&lt;/td&gt;[39m
-              [36m&lt;td[39m
-                [33mclass[39m=[32m&quot;sc-kcLKEh ghzkgo&quot;[39m
-              [36m&gt;[39m
-                [0mDavid Black[0m
-              [36m&lt;/td&gt;[39m
-              [36m&lt;td[39m
-                [33mclass[39m=[32m&quot;sc-kcLKEh ghzkgo&quot;[39m
-              [36m&gt;[39m
-                [0mJPY[0m
-              [36m&lt;/td&gt;[39m
-              [36m&lt;td[39m
-                [33mclass[39m=[32m&quot;sc-kcLKEh ghzkgo&quot;[39m
-              [36m&gt;[39m
-                [36m&lt;span[39m
-                  [33mclass[39m=[32m&quot;sc-dntSTA khJXFg&quot;[39m
-                  [33mstatus[39m=[32m&quot;pending&quot;[39m
-                [36m&gt;[39m
-                  [0mpending[0m
-                [36m&lt;/span&gt;[39m
-              [36m&lt;/td&gt;[39m
-            [36m&lt;/tr&gt;[39m
-            [36m&lt;tr[39m
-              [33mclass[39m=[32m&quot;sc-eqYatC jimWgY&quot;[39m
-            [36m&gt;[39m
-              [36m&lt;td[39m
-                [33mclass[39m=[32m&quot;sc-kcLKEh ghzkgo&quot;[39m
-              [36m&gt;[39m
-                [0mpay_134_5[0m
-              [36m&lt;/td&gt;[39m
-              [36m&lt;td[39m
-                [33mclass[39m=[32m&quot;sc-kcLKEh ghzkgo&quot;[39m
-              [36m&gt;[39m
-                [0m2024-04-18T11:00:00Z[0m
-              [36m&lt;/td&gt;[39m
-              [36m&lt;td[39m
-                [33mclass[39m=[32m&quot;sc-kcLKEh ghzkgo&quot;[39m
-              [36m&gt;[39m
-                [0m85.25[0m
-              [36m&lt;/td&gt;[39m
-              [36m&lt;td[39m
-                [33mclass[39m=[32m&quot;sc-kcLKEh ghzkgo&quot;[39m
-              [36m&gt;[39m
-                [0mFiona Yellow[0m
-              [36m&lt;/td&gt;[39m
-              [36m&lt;td[39m
-                [33mclass[39m=[32m&quot;sc-kcLKEh ghzkgo&quot;[39m
-              [36m&gt;[39m
-                [0mAUD[0m
-              [36m&lt;/td&gt;[39m
-              [36m&lt;td[39m
-                [33mclass[39m=[32m&quot;sc-kcLKEh ghzkgo&quot;[39m
-              [36m&gt;[39m
-                [36m&lt;span[39m
-                  [33mclass[39m=[32m&quot;sc-dntSTA gCAHQk&quot;[39m
-                  [33mstatus[39m=[32m&quot;failed&quot;[39m
-                [36m&gt;[39m
-                  [0mfailed[0m
-                [36m&lt;/span&gt;[39m
-              [36m&lt;/td&gt;[39m
-            [36m&lt;/tr&gt;[39m
-          [36m&lt;/table&gt;[39m
-        [36m&lt;/div&gt;[39m
-      [36m&lt;/div&gt;[39m
-    [36m&lt;/div&gt;[39m
-  [36m&lt;/body&gt;[39m
-[36m&lt;/html&gt;[39m" type="AssertionError">
-AssertionError: expected &apos;EUR&apos; to be &apos;USD&apos; // Object.is equality
-
-Ignored nodes: comments, script, style
-&lt;html&gt;
-  &lt;head /&gt;
-  &lt;body&gt;
-    &lt;div&gt;
-      &lt;div
-        class=&quot;sc-bRKDuR jKQypZ&quot;
-      &gt;
-        &lt;form
-          role=&quot;search&quot;
-        &gt;
-          &lt;div
-            class=&quot;sc-ggWZvA bgfZcS&quot;
-          &gt;
-            &lt;input
-              aria-label=&quot;Search payments&quot;
-              class=&quot;sc-dTvVRJ fpvSvd&quot;
-              placeholder=&quot;Enter payment ID&quot;
-              value=&quot;&quot;
-            /&gt;
-            &lt;select
-              aria-label=&quot;Filter by currency&quot;
-              class=&quot;sc-jwTyAe jlToPj&quot;
-            &gt;
-              &lt;option
-                value=&quot;&quot;
-              &gt;
-                Currencies
-              &lt;/option&gt;
-              &lt;option
-                value=&quot;USD&quot;
-              &gt;
-                USD
-              &lt;/option&gt;
-              &lt;option
-                value=&quot;EUR&quot;
-              &gt;
-                EUR
-              &lt;/option&gt;
-              &lt;option
-                value=&quot;GBP&quot;
-              &gt;
-                GBP
-              &lt;/option&gt;
-              &lt;option
-                value=&quot;AUD&quot;
-              &gt;
-                AUD
-              &lt;/option&gt;
-              &lt;option
-                value=&quot;CAD&quot;
-              &gt;
-                CAD
-              &lt;/option&gt;
-              &lt;option
-                value=&quot;ZAR&quot;
-              &gt;
-                ZAR
-              &lt;/option&gt;
-              &lt;option
-                value=&quot;JPY&quot;
-              &gt;
-                JPY
-              &lt;/option&gt;
-              &lt;option
-                value=&quot;CZK&quot;
-              &gt;
-                CZK
-              &lt;/option&gt;
-            &lt;/select&gt;
-            &lt;button
-              class=&quot;sc-hjsuWn dbdxIj&quot;
-              type=&quot;submit&quot;
-            &gt;
-              Search
-            &lt;/button&gt;
-            &lt;button
-              class=&quot;sc-jJLAfE fKjiaU&quot;
-            &gt;
-              Clear Filters
-            &lt;/button&gt;
-          &lt;/div&gt;
-        &lt;/form&gt;
-        &lt;div
-          class=&quot;sc-kNOymR ibVggx&quot;
-        &gt;
-          &lt;table
-            class=&quot;sc-dYwGCk eULYsB&quot;
-          &gt;
-            &lt;thead
-              class=&quot;sc-gGKoUb hOCBLK&quot;
-            &gt;
-              &lt;tr
-                class=&quot;sc-hwddKA dZtaYe&quot;
-              &gt;
-                &lt;th
-                  class=&quot;sc-lgpSej ZfqIb&quot;
-                &gt;
-                  Payment ID
-                &lt;/th&gt;
-                &lt;th
-                  class=&quot;sc-lgpSej ZfqIb&quot;
-                &gt;
-                  Date
-                &lt;/th&gt;
-                &lt;th
-                  class=&quot;sc-lgpSej ZfqIb&quot;
-                &gt;
-                  Amount
-                &lt;/th&gt;
-                &lt;th
-                  class=&quot;sc-lgpSej ZfqIb&quot;
-                &gt;
-                  Customer
-                &lt;/th&gt;
-                &lt;th
-                  class=&quot;sc-lgpSej ZfqIb&quot;
-                &gt;
-                  Currency
-                &lt;/th&gt;
-                &lt;th
-                  class=&quot;sc-lgpSej ZfqIb&quot;
-                &gt;
-                  Status
-                &lt;/th&gt;
-              &lt;/tr&gt;
-            &lt;/thead&gt;
-            &lt;tr
-              class=&quot;sc-eqYatC jimWgY&quot;
-            &gt;
-              &lt;td
-                class=&quot;sc-kcLKEh ghzkgo&quot;
-              &gt;
-                pay_134_1
-              &lt;/td&gt;
-              &lt;td
-                class=&quot;sc-kcLKEh ghzkgo&quot;
-              &gt;
-                2024-04-15T10:00:00Z
-              &lt;/td&gt;
-              &lt;td
-                class=&quot;sc-kcLKEh ghzkgo&quot;
-              &gt;
-                250
-              &lt;/td&gt;
-              &lt;td
-                class=&quot;sc-kcLKEh ghzkgo&quot;
-              &gt;
-                Alice Green
-              &lt;/td&gt;
-              &lt;td
-                class=&quot;sc-kcLKEh ghzkgo&quot;
-              &gt;
-                USD
-              &lt;/td&gt;
-              &lt;td
-                class=&quot;sc-kcLKEh ghzkgo&quot;
-              &gt;
-                &lt;span
-                  class=&quot;sc-dntSTA ilNIKZ&quot;
-                  status=&quot;completed&quot;
-                &gt;
-                  completed
-                &lt;/span&gt;
-              &lt;/td&gt;
-            &lt;/tr&gt;
-            &lt;tr
-              class=&quot;sc-eqYatC jimWgY&quot;
-            &gt;
-              &lt;td
-                class=&quot;sc-kcLKEh ghzkgo&quot;
-              &gt;
-                pay_134_2
-              &lt;/td&gt;
-              &lt;td
-                class=&quot;sc-kcLKEh ghzkgo&quot;
-              &gt;
-                2024-04-15T11:00:00Z
-              &lt;/td&gt;
-              &lt;td
-                class=&quot;sc-kcLKEh ghzkgo&quot;
-              &gt;
-                150.5
-              &lt;/td&gt;
-              &lt;td
-                class=&quot;sc-kcLKEh ghzkgo&quot;
-              &gt;
-                Bob Red
-              &lt;/td&gt;
-              &lt;td
-                class=&quot;sc-kcLKEh ghzkgo&quot;
-              &gt;
-                EUR
-              &lt;/td&gt;
-              &lt;td
-                class=&quot;sc-kcLKEh ghzkgo&quot;
-              &gt;
-                &lt;span
-                  class=&quot;sc-dntSTA khJXFg&quot;
-                  status=&quot;pending&quot;
-                &gt;
-                  pending
-                &lt;/span&gt;
-              &lt;/td&gt;
-            &lt;/tr&gt;
-            &lt;tr
-              class=&quot;sc-eqYatC jimWgY&quot;
-            &gt;
-              &lt;td
-                class=&quot;sc-kcLKEh ghzkgo&quot;
-              &gt;
-                pay_134_3
-              &lt;/td&gt;
-              &lt;td
-                class=&quot;sc-kcLKEh ghzkgo&quot;
-              &gt;
-                2024-04-16T09:30:00Z
-              &lt;/td&gt;
-              &lt;td
-                class=&quot;sc-kcLKEh ghzkgo&quot;
-              &gt;
-                120.75
-              &lt;/td&gt;
-              &lt;td
-                class=&quot;sc-kcLKEh ghzkgo&quot;
-              &gt;
-                Eva White
-              &lt;/td&gt;
-              &lt;td
-                class=&quot;sc-kcLKEh ghzkgo&quot;
-              &gt;
-                GBP
-              &lt;/td&gt;
-              &lt;td
-                class=&quot;sc-kcLKEh ghzkgo&quot;
-              &gt;
-                &lt;span
-                  class=&quot;sc-dntSTA ilNIKZ&quot;
-                  status=&quot;completed&quot;
-                &gt;
-                  completed
-                &lt;/span&gt;
-              &lt;/td&gt;
-            &lt;/tr&gt;
-            &lt;tr
-              class=&quot;sc-eqYatC jimWgY&quot;
-            &gt;
-              &lt;td
-                class=&quot;sc-kcLKEh ghzkgo&quot;
-              &gt;
-                pay_134_4
-              &lt;/td&gt;
-              &lt;td
-                class=&quot;sc-kcLKEh ghzkgo&quot;
-              &gt;
-                2024-04-17T10:00:00Z
-              &lt;/td&gt;
-              &lt;td
-                class=&quot;sc-kcLKEh ghzkgo&quot;
-              &gt;
-                200
-              &lt;/td&gt;
-              &lt;td
-                class=&quot;sc-kcLKEh ghzkgo&quot;
-              &gt;
-                David Black
-              &lt;/td&gt;
-              &lt;td
-                class=&quot;sc-kcLKEh ghzkgo&quot;
-              &gt;
-                JPY
-              &lt;/td&gt;
-              &lt;td
-                class=&quot;sc-kcLKEh ghzkgo&quot;
-              &gt;
-                &lt;span
-                  class=&quot;sc-dntSTA khJXFg&quot;
-                  status=&quot;pending&quot;
-                &gt;
-                  pending
-                &lt;/span&gt;
-              &lt;/td&gt;
-            &lt;/tr&gt;
-            &lt;tr
-              class=&quot;sc-eqYatC jimWgY&quot;
-            &gt;
-              &lt;td
-                class=&quot;sc-kcLKEh ghzkgo&quot;
-              &gt;
-                pay_134_5
-              &lt;/td&gt;
-              &lt;td
-                class=&quot;sc-kcLKEh ghzkgo&quot;
-              &gt;
-                2024-04-18T11:00:00Z
-              &lt;/td&gt;
-              &lt;td
-                class=&quot;sc-kcLKEh ghzkgo&quot;
-              &gt;
-                85.25
-              &lt;/td&gt;
-              &lt;td
-                class=&quot;sc-kcLKEh ghzkgo&quot;
-              &gt;
-                Fiona Yellow
-              &lt;/td&gt;
-              &lt;td
-                class=&quot;sc-kcLKEh ghzkgo&quot;
-              &gt;
-                AUD
-              &lt;/td&gt;
-              &lt;td
-                class=&quot;sc-kcLKEh ghzkgo&quot;
-              &gt;
-                &lt;span
-                  class=&quot;sc-dntSTA gCAHQk&quot;
-                  status=&quot;failed&quot;
-                &gt;
-                  failed
-                &lt;/span&gt;
-              &lt;/td&gt;
-            &lt;/tr&gt;
-          &lt;/table&gt;
-        &lt;/div&gt;
-      &lt;/div&gt;
-    &lt;/div&gt;
-  &lt;/body&gt;
-&lt;/html&gt;
-
-Expected: &quot;USD&quot;
-Received: &quot;EUR&quot;
-
- ❯ src/components/__tests__/PaymentsPage.test.tsx:66:64
- ❯ src/components/__tests__/PaymentsPage.test.tsx:66:21
- ❯ runWithExpensiveErrorDiagnosticsDisabled node_modules/@testing-library/dom/dist/config.js:47:12
- ❯ checkCallback node_modules/@testing-library/dom/dist/wait-for.js:124:77
- ❯ Timeout.checkRealTimersCallback node_modules/@testing-library/dom/dist/wait-for.js:118:16
-            </failure>
         </testcase>
-        <testcase classname="src/components/__tests__/PaymentsPage.test.tsx" name="PaymentsPage - Currency filter &gt; resets the currency filter back to default when Clear Filters is clicked" time="0.023535833">
+        <testcase classname="src/components/__tests__/PaymentsPage.test.tsx" name="PaymentsPage - Currency filter &gt; includes a default &apos;all currencies&apos; option" time="0.012156208">
             <system-out>
-Fetching payments with search: 
+data [90mundefined[39m
 
-Fetching payments with search: 
+            </system-out>
+        </testcase>
+        <testcase classname="src/components/__tests__/PaymentsPage.test.tsx" name="PaymentsPage - Currency filter &gt; only shows payments matching the selected currency" time="0.033812083">
+            <system-out>
+data [90mundefined[39m
+
+data {
+  payments: [
+    {
+      id: [32m&apos;pay_134_1&apos;[39m,
+      customerName: [32m&apos;Alice Green&apos;[39m,
+      amount: [33m250[39m,
+      customerAddress: [32m&apos;101 Green St, Springfield, USA&apos;[39m,
+      currency: [32m&apos;USD&apos;[39m,
+      status: [32m&apos;completed&apos;[39m,
+      date: [32m&apos;2024-04-15T10:00:00Z&apos;[39m,
+      description: [32m&apos;Service payment&apos;[39m
+    },
+    {
+      id: [32m&apos;pay_134_2&apos;[39m,
+      customerName: [32m&apos;Bob Red&apos;[39m,
+      amount: [33m150.5[39m,
+      customerAddress: [32m&apos;202 Red Ave, Paris, France&apos;[39m,
+      currency: [32m&apos;EUR&apos;[39m,
+      status: [32m&apos;pending&apos;[39m,
+      date: [32m&apos;2024-04-15T11:00:00Z&apos;[39m,
+      description: [32m&apos;Product purchase&apos;[39m
+    },
+    {
+      id: [32m&apos;pay_134_3&apos;[39m,
+      customerName: [32m&apos;Eva White&apos;[39m,
+      amount: [33m120.75[39m,
+      customerAddress: [32m&apos;303 White Blvd, London, UK&apos;[39m,
+      currency: [32m&apos;GBP&apos;[39m,
+      status: [32m&apos;completed&apos;[39m,
+      date: [32m&apos;2024-04-16T09:30:00Z&apos;[39m,
+      description: [32m&apos;Annual fee&apos;[39m
+    },
+    {
+      id: [32m&apos;pay_134_4&apos;[39m,
+      customerName: [32m&apos;David Black&apos;[39m,
+      amount: [33m200[39m,
+      customerAddress: [32m&apos;404 Black Ln, Tokyo, Japan&apos;[39m,
+      currency: [32m&apos;JPY&apos;[39m,
+      status: [32m&apos;pending&apos;[39m,
+      date: [32m&apos;2024-04-17T10:00:00Z&apos;[39m,
+      description: [32m&apos;One-time payment&apos;[39m
+    },
+    {
+      id: [32m&apos;pay_134_5&apos;[39m,
+      customerName: [32m&apos;Fiona Yellow&apos;[39m,
+      amount: [33m85.25[39m,
+      customerAddress: [32m&apos;505 Yellow Way, Sydney, Australia&apos;[39m,
+      currency: [32m&apos;AUD&apos;[39m,
+      status: [32m&apos;failed&apos;[39m,
+      date: [32m&apos;2024-04-18T11:00:00Z&apos;[39m,
+      description: [32m&apos;Refunded service&apos;[39m
+    }
+  ],
+  total: [33m77[39m,
+  page: [33m1[39m,
+  pageSize: [33m5[39m
+}
+data {
+  payments: [
+    {
+      id: [32m&apos;pay_134_1&apos;[39m,
+      customerName: [32m&apos;Alice Green&apos;[39m,
+      amount: [33m250[39m,
+      customerAddress: [32m&apos;101 Green St, Springfield, USA&apos;[39m,
+      currency: [32m&apos;USD&apos;[39m,
+      status: [32m&apos;completed&apos;[39m,
+      date: [32m&apos;2024-04-15T10:00:00Z&apos;[39m,
+      description: [32m&apos;Service payment&apos;[39m
+    },
+    {
+      id: [32m&apos;pay_134_2&apos;[39m,
+      customerName: [32m&apos;Bob Red&apos;[39m,
+      amount: [33m150.5[39m,
+      customerAddress: [32m&apos;202 Red Ave, Paris, France&apos;[39m,
+      currency: [32m&apos;EUR&apos;[39m,
+      status: [32m&apos;pending&apos;[39m,
+      date: [32m&apos;2024-04-15T11:00:00Z&apos;[39m,
+      description: [32m&apos;Product purchase&apos;[39m
+    },
+    {
+      id: [32m&apos;pay_134_3&apos;[39m,
+      customerName: [32m&apos;Eva White&apos;[39m,
+      amount: [33m120.75[39m,
+      customerAddress: [32m&apos;303 White Blvd, London, UK&apos;[39m,
+      currency: [32m&apos;GBP&apos;[39m,
+      status: [32m&apos;completed&apos;[39m,
+      date: [32m&apos;2024-04-16T09:30:00Z&apos;[39m,
+      description: [32m&apos;Annual fee&apos;[39m
+    },
+    {
+      id: [32m&apos;pay_134_4&apos;[39m,
+      customerName: [32m&apos;David Black&apos;[39m,
+      amount: [33m200[39m,
+      customerAddress: [32m&apos;404 Black Ln, Tokyo, Japan&apos;[39m,
+      currency: [32m&apos;JPY&apos;[39m,
+      status: [32m&apos;pending&apos;[39m,
+      date: [32m&apos;2024-04-17T10:00:00Z&apos;[39m,
+      description: [32m&apos;One-time payment&apos;[39m
+    },
+    {
+      id: [32m&apos;pay_134_5&apos;[39m,
+      customerName: [32m&apos;Fiona Yellow&apos;[39m,
+      amount: [33m85.25[39m,
+      customerAddress: [32m&apos;505 Yellow Way, Sydney, Australia&apos;[39m,
+      currency: [32m&apos;AUD&apos;[39m,
+      status: [32m&apos;failed&apos;[39m,
+      date: [32m&apos;2024-04-18T11:00:00Z&apos;[39m,
+      description: [32m&apos;Refunded service&apos;[39m
+    }
+  ],
+  total: [33m77[39m,
+  page: [33m1[39m,
+  pageSize: [33m5[39m
+}
+
+data {
+  payments: [
+    {
+      id: [32m&apos;pay_134_1&apos;[39m,
+      customerName: [32m&apos;Alice Green&apos;[39m,
+      amount: [33m250[39m,
+      customerAddress: [32m&apos;101 Green St, Springfield, USA&apos;[39m,
+      currency: [32m&apos;USD&apos;[39m,
+      status: [32m&apos;completed&apos;[39m,
+      date: [32m&apos;2024-04-15T10:00:00Z&apos;[39m,
+      description: [32m&apos;Service payment&apos;[39m
+    },
+    {
+      id: [32m&apos;pay_456_1&apos;[39m,
+      customerName: [32m&apos;Charlie Blue&apos;[39m,
+      amount: [33m300[39m,
+      customerAddress: [32m&apos;303 Blue St, Berlin, Germany&apos;[39m,
+      currency: [32m&apos;USD&apos;[39m,
+      status: [32m&apos;completed&apos;[39m,
+      date: [32m&apos;2024-04-15T12:00:00Z&apos;[39m,
+      description: [32m&apos;Subscription payment&apos;[39m
+    },
+    {
+      id: [32m&apos;pay_456_4&apos;[39m,
+      customerName: [32m&apos;Jack Pink&apos;[39m,
+      amount: [33m350[39m,
+      customerAddress: [32m&apos;606 Pink Rd, Lisbon, Portugal&apos;[39m,
+      currency: [32m&apos;USD&apos;[39m,
+      status: [32m&apos;pending&apos;[39m,
+      date: [32m&apos;2024-04-17T15:00:00Z&apos;[39m,
+      description: [32m&apos;Product upgrade&apos;[39m
+    },
+    {
+      id: [32m&apos;pay_456_7&apos;[39m,
+      customerName: [32m&apos;Noah Blue&apos;[39m,
+      amount: [33m100[39m,
+      customerAddress: [32m&apos;909 Blue Ave, Berlin, Germany&apos;[39m,
+      currency: [32m&apos;USD&apos;[39m,
+      status: [32m&apos;completed&apos;[39m,
+      date: [32m&apos;2024-04-18T18:00:00Z&apos;[39m,
+      description: [32m&apos;Partial payment&apos;[39m
+    },
+    {
+      id: [32m&apos;pay_456_9&apos;[39m,
+      customerName: [32m&apos;Paul Green&apos;[39m,
+      amount: [33m150[39m,
+      customerAddress: [32m&apos;1111 Green Ln, New York, USA&apos;[39m,
+      currency: [32m&apos;USD&apos;[39m,
+      status: [32m&apos;failed&apos;[39m,
+      date: [32m&apos;2024-04-18T20:00:00Z&apos;[39m,
+      description: [32m&apos;Payment failed&apos;[39m
+    }
+  ],
+  total: [33m22[39m,
+  page: [33m1[39m,
+  pageSize: [33m5[39m
+}
+
+            </system-out>
+        </testcase>
+        <testcase classname="src/components/__tests__/PaymentsPage.test.tsx" name="PaymentsPage - Currency filter &gt; resets the currency filter back to default when Clear Filters is clicked" time="0.019323667">
+            <system-out>
+data [90mundefined[39m
+
+data {
+  payments: [
+    {
+      id: [32m&apos;pay_134_1&apos;[39m,
+      customerName: [32m&apos;Alice Green&apos;[39m,
+      amount: [33m250[39m,
+      customerAddress: [32m&apos;101 Green St, Springfield, USA&apos;[39m,
+      currency: [32m&apos;USD&apos;[39m,
+      status: [32m&apos;completed&apos;[39m,
+      date: [32m&apos;2024-04-15T10:00:00Z&apos;[39m,
+      description: [32m&apos;Service payment&apos;[39m
+    },
+    {
+      id: [32m&apos;pay_134_2&apos;[39m,
+      customerName: [32m&apos;Bob Red&apos;[39m,
+      amount: [33m150.5[39m,
+      customerAddress: [32m&apos;202 Red Ave, Paris, France&apos;[39m,
+      currency: [32m&apos;EUR&apos;[39m,
+      status: [32m&apos;pending&apos;[39m,
+      date: [32m&apos;2024-04-15T11:00:00Z&apos;[39m,
+      description: [32m&apos;Product purchase&apos;[39m
+    },
+    {
+      id: [32m&apos;pay_134_3&apos;[39m,
+      customerName: [32m&apos;Eva White&apos;[39m,
+      amount: [33m120.75[39m,
+      customerAddress: [32m&apos;303 White Blvd, London, UK&apos;[39m,
+      currency: [32m&apos;GBP&apos;[39m,
+      status: [32m&apos;completed&apos;[39m,
+      date: [32m&apos;2024-04-16T09:30:00Z&apos;[39m,
+      description: [32m&apos;Annual fee&apos;[39m
+    },
+    {
+      id: [32m&apos;pay_134_4&apos;[39m,
+      customerName: [32m&apos;David Black&apos;[39m,
+      amount: [33m200[39m,
+      customerAddress: [32m&apos;404 Black Ln, Tokyo, Japan&apos;[39m,
+      currency: [32m&apos;JPY&apos;[39m,
+      status: [32m&apos;pending&apos;[39m,
+      date: [32m&apos;2024-04-17T10:00:00Z&apos;[39m,
+      description: [32m&apos;One-time payment&apos;[39m
+    },
+    {
+      id: [32m&apos;pay_134_5&apos;[39m,
+      customerName: [32m&apos;Fiona Yellow&apos;[39m,
+      amount: [33m85.25[39m,
+      customerAddress: [32m&apos;505 Yellow Way, Sydney, Australia&apos;[39m,
+      currency: [32m&apos;AUD&apos;[39m,
+      status: [32m&apos;failed&apos;[39m,
+      date: [32m&apos;2024-04-18T11:00:00Z&apos;[39m,
+      description: [32m&apos;Refunded service&apos;[39m
+    }
+  ],
+  total: [33m77[39m,
+  page: [33m1[39m,
+  pageSize: [33m5[39m
+}
+data {
+  payments: [
+    {
+      id: [32m&apos;pay_134_1&apos;[39m,
+      customerName: [32m&apos;Alice Green&apos;[39m,
+      amount: [33m250[39m,
+      customerAddress: [32m&apos;101 Green St, Springfield, USA&apos;[39m,
+      currency: [32m&apos;USD&apos;[39m,
+      status: [32m&apos;completed&apos;[39m,
+      date: [32m&apos;2024-04-15T10:00:00Z&apos;[39m,
+      description: [32m&apos;Service payment&apos;[39m
+    },
+    {
+      id: [32m&apos;pay_134_2&apos;[39m,
+      customerName: [32m&apos;Bob Red&apos;[39m,
+      amount: [33m150.5[39m,
+      customerAddress: [32m&apos;202 Red Ave, Paris, France&apos;[39m,
+      currency: [32m&apos;EUR&apos;[39m,
+      status: [32m&apos;pending&apos;[39m,
+      date: [32m&apos;2024-04-15T11:00:00Z&apos;[39m,
+      description: [32m&apos;Product purchase&apos;[39m
+    },
+    {
+      id: [32m&apos;pay_134_3&apos;[39m,
+      customerName: [32m&apos;Eva White&apos;[39m,
+      amount: [33m120.75[39m,
+      customerAddress: [32m&apos;303 White Blvd, London, UK&apos;[39m,
+      currency: [32m&apos;GBP&apos;[39m,
+      status: [32m&apos;completed&apos;[39m,
+      date: [32m&apos;2024-04-16T09:30:00Z&apos;[39m,
+      description: [32m&apos;Annual fee&apos;[39m
+    },
+    {
+      id: [32m&apos;pay_134_4&apos;[39m,
+      customerName: [32m&apos;David Black&apos;[39m,
+      amount: [33m200[39m,
+      customerAddress: [32m&apos;404 Black Ln, Tokyo, Japan&apos;[39m,
+      currency: [32m&apos;JPY&apos;[39m,
+      status: [32m&apos;pending&apos;[39m,
+      date: [32m&apos;2024-04-17T10:00:00Z&apos;[39m,
+      description: [32m&apos;One-time payment&apos;[39m
+    },
+    {
+      id: [32m&apos;pay_134_5&apos;[39m,
+      customerName: [32m&apos;Fiona Yellow&apos;[39m,
+      amount: [33m85.25[39m,
+      customerAddress: [32m&apos;505 Yellow Way, Sydney, Australia&apos;[39m,
+      currency: [32m&apos;AUD&apos;[39m,
+      status: [32m&apos;failed&apos;[39m,
+      date: [32m&apos;2024-04-18T11:00:00Z&apos;[39m,
+      description: [32m&apos;Refunded service&apos;[39m
+    }
+  ],
+  total: [33m77[39m,
+  page: [33m1[39m,
+  pageSize: [33m5[39m
+}
 
             </system-out>
         </testcase>

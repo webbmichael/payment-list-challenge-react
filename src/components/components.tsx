@@ -87,6 +87,11 @@ export const SearchButton = styled.button`
   &:hover {
     background-color: rgb(33, 65, 154);
   }
+
+    &:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
 `;
 
 export const ClearButton = styled.button`
@@ -98,6 +103,11 @@ export const ClearButton = styled.button`
 
   &:hover {
     background-color: #4b5563;
+  }
+
+    &:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
   }
 `;
 
@@ -177,7 +187,7 @@ export const Spinner = styled.div`
   }
 `;
 
-export const ErrorBox = styled.div.attrs({ role: 'alert' })`
+export const ErrorBox = styled.div`
   padding: 1rem;
   margin-bottom: 1rem;
   color: #b91c1c;

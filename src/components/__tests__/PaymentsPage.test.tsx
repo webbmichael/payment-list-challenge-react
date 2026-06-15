@@ -58,6 +58,9 @@ describe("PaymentsPage - Currency filter", () => {
     const currencySelect = screen.getByRole("combobox", { name: I18N.CURRENCY_FILTER_LABEL });
     fireEvent.change(currencySelect, { target: { value: "USD" } });
 
+    const searchButton = screen.getByRole("button", { name: I18N.SEARCH_BUTTON });
+    fireEvent.click(searchButton);
+
     await waitFor(() => {
       const currencyCells = screen.getAllByRole("cell").filter((cell) =>
         ["USD", "EUR", "GBP", "AUD", "CAD", "ZAR", "JPY", "CZK"].includes(cell.textContent || "")
