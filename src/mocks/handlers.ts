@@ -1,4 +1,5 @@
 import { http, HttpResponse } from "msw";
+// import {delay} from "msw"
 import {
   mockPayments123,
   mockPayments000,
@@ -27,6 +28,9 @@ allPayments.forEach(payment => {
 
 export const handlers = [
   http.get(`*${API_URL}`, async ({ request }) => {
+    // Uncomment the line below to simulate network delay for testing loading states
+    // await delay(5000);
+
     const url = new URL(request.url);
     const search = url.searchParams.get("search")?.toLowerCase() || "";
     const currency = url.searchParams.get("currency") || "";
@@ -59,14 +63,14 @@ export const handlers = [
     // Filter payments based on search criteria and filters
     filteredPayments = allPayments.filter((pay) => {
       // Search filter
-      const matchesSearch = !search || 
+      const matchesSearch = !search ||
         pay.id.toLowerCase().includes(search) ||
         pay.status?.toLowerCase().includes(search) ||
         pay.currency?.toLowerCase().includes(search);
-      
+
       // Currency filter
       const matchesCurrency = !currency || pay.currency === currency;
-      
+
       return matchesSearch && matchesCurrency;
     });
 

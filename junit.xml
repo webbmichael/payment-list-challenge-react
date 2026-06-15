@@ -1,0 +1,291 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<testsuites name="vitest tests" tests="15" failures="0" errors="0" time="0.331205">
+    <testsuite name="src/App.test.tsx" timestamp="2026-06-15T17:20:39.920Z" hostname="Michaels-Air.lan" tests="11" failures="0" errors="0" skipped="0" time="0.209249833">
+        <testcase classname="src/App.test.tsx" name="App - Step 1: Basic Payment List &gt; should fetch and display payments in a table with page=1 and pageSize=5" time="0.078450792">
+        </testcase>
+        <testcase classname="src/App.test.tsx" name="App - Step 2: Search by Payment ID &gt; should have a search input for payment ID" time="0.005605375">
+        </testcase>
+        <testcase classname="src/App.test.tsx" name="App - Step 2: Search by Payment ID &gt; should search for payments by payment ID" time="0.018806375">
+        </testcase>
+        <testcase classname="src/App.test.tsx" name="App - Step 3: Clear Filters &gt; should clear all filters when clear button is clicked" time="0.015956833">
+        </testcase>
+        <testcase classname="src/App.test.tsx" name="App - Step 4: Handle Payment Not Found &gt; should display error message when payment ID is not found" time="0.021985083">
+            <system-err>
+Query failed: payments,[object Object],[object Object] AxiosError: Request failed with status code 404
+    at settle [90m(file:///Users/michaelwebb/dev/payment-list-challenge-react/[39mnode_modules/[4maxios[24m/lib/core/settle.js:19:12[90m)[39m
+    at XMLHttpRequest.onloadend [90m(file:///Users/michaelwebb/dev/payment-list-challenge-react/[39mnode_modules/[4maxios[24m/lib/adapters/xhr.js:59:7[90m)[39m
+    at XMLHttpRequest.methodCall [90m(file:///Users/michaelwebb/dev/payment-list-challenge-react/[39mnode_modules/[4m@mswjs/interceptors[24m/src/interceptors/XMLHttpRequest/XMLHttpRequestController.ts:207:20[90m)[39m
+    at Proxy.&lt;anonymous&gt; [90m(file:///Users/michaelwebb/dev/payment-list-challenge-react/[39mnode_modules/[4m@mswjs/interceptors[24m/src/utils/createProxy.ts:93:29[90m)[39m
+    at XMLHttpRequestController.trigger [90m(file:///Users/michaelwebb/dev/payment-list-challenge-react/[39mnode_modules/[4m@mswjs/interceptors[24m/src/interceptors/XMLHttpRequest/XMLHttpRequestController.ts:631:16[90m)[39m
+    at finalizeResponse [90m(file:///Users/michaelwebb/dev/payment-list-challenge-react/[39mnode_modules/[4m@mswjs/interceptors[24m/src/interceptors/XMLHttpRequest/XMLHttpRequestController.ts:421:12[90m)[39m
+    at readNextResponseBodyChunk [90m(file:///Users/michaelwebb/dev/payment-list-challenge-react/[39mnode_modules/[4m@mswjs/interceptors[24m/src/interceptors/XMLHttpRequest/XMLHttpRequestController.ts:437:11[90m)[39m
+[90m    at runNextTicks (node:internal/process/task_queues:65:5)[39m
+[90m    at listOnTimeout (node:internal/timers:567:9)[39m
+[90m    at processTimers (node:internal/timers:541:7)[39m
+    at Axios.request [90m(file:///Users/michaelwebb/dev/payment-list-challenge-react/[39mnode_modules/[4maxios[24m/lib/core/Axios.js:45:41[90m)[39m
+[90m    at runNextTicks (node:internal/process/task_queues:65:5)[39m
+[90m    at listOnTimeout (node:internal/timers:567:9)[39m
+[90m    at processTimers (node:internal/timers:541:7)[39m
+    at fetchPayments [90m(/Users/michaelwebb/dev/payment-list-challenge-react/[39msrc/hooks/usePayments.ts:9:20[90m)[39m {
+  code: [32m&apos;ERR_BAD_REQUEST&apos;[39m,
+  config: {
+    transitional: {
+      silentJSONParsing: [33mtrue[39m,
+      forcedJSONParsing: [33mtrue[39m,
+      clarifyTimeoutError: [33mfalse[39m
+    },
+    adapter: [ [32m&apos;xhr&apos;[39m, [32m&apos;http&apos;[39m, [32m&apos;fetch&apos;[39m ],
+    transformRequest: [ [36m[Function: transformRequest][39m ],
+    transformResponse: [ [36m[Function: transformResponse][39m ],
+    timeout: [33m0[39m,
+    xsrfCookieName: [32m&apos;XSRF-TOKEN&apos;[39m,
+    xsrfHeaderName: [32m&apos;X-XSRF-TOKEN&apos;[39m,
+    maxContentLength: [33m-1[39m,
+    maxBodyLength: [33m-1[39m,
+    env: { FormData: [36m[Function [FormData]][39m, Blob: [36m[class Blob][39m },
+    validateStatus: [36m[Function: validateStatus][39m,
+    headers: Object [AxiosHeaders] {
+      Accept: [32m&apos;application/json, text/plain, */*&apos;[39m,
+      [32m&apos;Content-Type&apos;[39m: [90mundefined[39m
+    },
+    params: { page: [33m1[39m, pageSize: [33m5[39m, search: [32m&apos;pay_404&apos;[39m, currency: [32m&apos;&apos;[39m },
+    method: [32m&apos;get&apos;[39m,
+    url: [32m&apos;/api/payments&apos;[39m,
+    allowAbsoluteUrls: [33mtrue[39m,
+    data: [90mundefined[39m
+  },
+  request: XMLHttpRequest {
+    open: [36m[Function: open][39m,
+    setRequestHeader: [36m[Function: setRequestHeader][39m,
+    send: [36m[Function: send][39m,
+    abort: [36m[Function: abort][39m,
+    getResponseHeader: [36m[Function (anonymous)][39m,
+    getAllResponseHeaders: [36m[Function (anonymous)][39m,
+    overrideMimeType: [36m[Function: overrideMimeType][39m,
+    onreadystatechange: [36m[Getter/Setter][39m,
+    readyState: [33m4[39m,
+    timeout: [36m[Getter/Setter][39m,
+    withCredentials: [36m[Getter/Setter][39m,
+    upload: XMLHttpRequestUpload {},
+    responseURL: [32m&apos;http://localhost:3000/api/payments?page=1&amp;pageSize=5&amp;search=pay_404&amp;currency=&apos;[39m,
+    status: [33m404[39m,
+    statusText: [32m&apos;Not Found&apos;[39m,
+    responseType: [36m[Getter/Setter][39m,
+    response: [36m[Getter][39m,
+    responseText: [36m[Getter][39m,
+    responseXML: [36m[Getter][39m,
+    UNSENT: [33m0[39m,
+    OPENED: [33m1[39m,
+    HEADERS_RECEIVED: [33m2[39m,
+    LOADING: [33m3[39m,
+    DONE: [33m4[39m,
+    [32mSymbol(SameObject caches)[39m: [Object: null prototype] { upload: XMLHttpRequestUpload {} }
+  },
+  response: {
+    data: { message: [32m&apos;Payment not found&apos;[39m },
+    status: [33m404[39m,
+    statusText: [32m&apos;Not Found&apos;[39m,
+    headers: Object [AxiosHeaders] {
+      [32m&apos;content-length&apos;[39m: [32m&apos;31&apos;[39m,
+      [32m&apos;content-type&apos;[39m: [32m&apos;application/json&apos;[39m
+    },
+    config: {
+      transitional: [36m[Object][39m,
+      adapter: [36m[Array][39m,
+      transformRequest: [36m[Array][39m,
+      transformResponse: [36m[Array][39m,
+      timeout: [33m0[39m,
+      xsrfCookieName: [32m&apos;XSRF-TOKEN&apos;[39m,
+      xsrfHeaderName: [32m&apos;X-XSRF-TOKEN&apos;[39m,
+      maxContentLength: [33m-1[39m,
+      maxBodyLength: [33m-1[39m,
+      env: [36m[Object][39m,
+      validateStatus: [36m[Function: validateStatus][39m,
+      headers: [36m[Object [AxiosHeaders]][39m,
+      params: [36m[Object][39m,
+      method: [32m&apos;get&apos;[39m,
+      url: [32m&apos;/api/payments&apos;[39m,
+      allowAbsoluteUrls: [33mtrue[39m,
+      data: [90mundefined[39m
+    },
+    request: XMLHttpRequest {
+      open: [36m[Function: open][39m,
+      setRequestHeader: [36m[Function: setRequestHeader][39m,
+      send: [36m[Function: send][39m,
+      abort: [36m[Function: abort][39m,
+      getResponseHeader: [36m[Function (anonymous)][39m,
+      getAllResponseHeaders: [36m[Function (anonymous)][39m,
+      overrideMimeType: [36m[Function: overrideMimeType][39m,
+      onreadystatechange: [36m[Getter/Setter][39m,
+      readyState: [33m4[39m,
+      timeout: [36m[Getter/Setter][39m,
+      withCredentials: [36m[Getter/Setter][39m,
+      upload: XMLHttpRequestUpload {},
+      responseURL: [32m&apos;http://localhost:3000/api/payments?page=1&amp;pageSize=5&amp;search=pay_404&amp;currency=&apos;[39m,
+      status: [33m404[39m,
+      statusText: [32m&apos;Not Found&apos;[39m,
+      responseType: [36m[Getter/Setter][39m,
+      response: [36m[Getter][39m,
+      responseText: [36m[Getter][39m,
+      responseXML: [36m[Getter][39m,
+      UNSENT: [33m0[39m,
+      OPENED: [33m1[39m,
+      HEADERS_RECEIVED: [33m2[39m,
+      LOADING: [33m3[39m,
+      DONE: [33m4[39m,
+      [32mSymbol(SameObject caches)[39m: [36m[Object: null prototype][39m
+    }
+  },
+  status: [33m404[39m
+}
+
+            </system-err>
+        </testcase>
+        <testcase classname="src/App.test.tsx" name="App - Step 5: Handle Server Error &gt; should display error message when API returns 500" time="0.014034833">
+            <system-err>
+Query failed: payments,[object Object],[object Object] AxiosError: Request failed with status code 500
+    at settle [90m(file:///Users/michaelwebb/dev/payment-list-challenge-react/[39mnode_modules/[4maxios[24m/lib/core/settle.js:19:12[90m)[39m
+    at XMLHttpRequest.onloadend [90m(file:///Users/michaelwebb/dev/payment-list-challenge-react/[39mnode_modules/[4maxios[24m/lib/adapters/xhr.js:59:7[90m)[39m
+    at XMLHttpRequest.methodCall [90m(file:///Users/michaelwebb/dev/payment-list-challenge-react/[39mnode_modules/[4m@mswjs/interceptors[24m/src/interceptors/XMLHttpRequest/XMLHttpRequestController.ts:207:20[90m)[39m
+    at Proxy.&lt;anonymous&gt; [90m(file:///Users/michaelwebb/dev/payment-list-challenge-react/[39mnode_modules/[4m@mswjs/interceptors[24m/src/utils/createProxy.ts:93:29[90m)[39m
+    at XMLHttpRequestController.trigger [90m(file:///Users/michaelwebb/dev/payment-list-challenge-react/[39mnode_modules/[4m@mswjs/interceptors[24m/src/interceptors/XMLHttpRequest/XMLHttpRequestController.ts:631:16[90m)[39m
+    at finalizeResponse [90m(file:///Users/michaelwebb/dev/payment-list-challenge-react/[39mnode_modules/[4m@mswjs/interceptors[24m/src/interceptors/XMLHttpRequest/XMLHttpRequestController.ts:421:12[90m)[39m
+    at readNextResponseBodyChunk [90m(file:///Users/michaelwebb/dev/payment-list-challenge-react/[39mnode_modules/[4m@mswjs/interceptors[24m/src/interceptors/XMLHttpRequest/XMLHttpRequestController.ts:437:11[90m)[39m
+    at Axios.request [90m(file:///Users/michaelwebb/dev/payment-list-challenge-react/[39mnode_modules/[4maxios[24m/lib/core/Axios.js:45:41[90m)[39m
+    at fetchPayments [90m(/Users/michaelwebb/dev/payment-list-challenge-react/[39msrc/hooks/usePayments.ts:9:20[90m)[39m {
+  code: [32m&apos;ERR_BAD_RESPONSE&apos;[39m,
+  config: {
+    transitional: {
+      silentJSONParsing: [33mtrue[39m,
+      forcedJSONParsing: [33mtrue[39m,
+      clarifyTimeoutError: [33mfalse[39m
+    },
+    adapter: [ [32m&apos;xhr&apos;[39m, [32m&apos;http&apos;[39m, [32m&apos;fetch&apos;[39m ],
+    transformRequest: [ [36m[Function: transformRequest][39m ],
+    transformResponse: [ [36m[Function: transformResponse][39m ],
+    timeout: [33m0[39m,
+    xsrfCookieName: [32m&apos;XSRF-TOKEN&apos;[39m,
+    xsrfHeaderName: [32m&apos;X-XSRF-TOKEN&apos;[39m,
+    maxContentLength: [33m-1[39m,
+    maxBodyLength: [33m-1[39m,
+    env: { FormData: [36m[Function [FormData]][39m, Blob: [36m[class Blob][39m },
+    validateStatus: [36m[Function: validateStatus][39m,
+    headers: Object [AxiosHeaders] {
+      Accept: [32m&apos;application/json, text/plain, */*&apos;[39m,
+      [32m&apos;Content-Type&apos;[39m: [90mundefined[39m
+    },
+    params: { page: [33m1[39m, pageSize: [33m5[39m, search: [32m&apos;pay_500&apos;[39m, currency: [32m&apos;&apos;[39m },
+    method: [32m&apos;get&apos;[39m,
+    url: [32m&apos;/api/payments&apos;[39m,
+    allowAbsoluteUrls: [33mtrue[39m,
+    data: [90mundefined[39m
+  },
+  request: XMLHttpRequest {
+    open: [36m[Function: open][39m,
+    setRequestHeader: [36m[Function: setRequestHeader][39m,
+    send: [36m[Function: send][39m,
+    abort: [36m[Function: abort][39m,
+    getResponseHeader: [36m[Function (anonymous)][39m,
+    getAllResponseHeaders: [36m[Function (anonymous)][39m,
+    overrideMimeType: [36m[Function: overrideMimeType][39m,
+    onreadystatechange: [36m[Getter/Setter][39m,
+    readyState: [33m4[39m,
+    timeout: [36m[Getter/Setter][39m,
+    withCredentials: [36m[Getter/Setter][39m,
+    upload: XMLHttpRequestUpload {},
+    responseURL: [32m&apos;http://localhost:3000/api/payments?page=1&amp;pageSize=5&amp;search=pay_500&amp;currency=&apos;[39m,
+    status: [33m500[39m,
+    statusText: [32m&apos;Internal Server Error&apos;[39m,
+    responseType: [36m[Getter/Setter][39m,
+    response: [36m[Getter][39m,
+    responseText: [36m[Getter][39m,
+    responseXML: [36m[Getter][39m,
+    UNSENT: [33m0[39m,
+    OPENED: [33m1[39m,
+    HEADERS_RECEIVED: [33m2[39m,
+    LOADING: [33m3[39m,
+    DONE: [33m4[39m,
+    [32mSymbol(SameObject caches)[39m: [Object: null prototype] { upload: XMLHttpRequestUpload {} }
+  },
+  response: {
+    data: { message: [32m&apos;Internal Server Error&apos;[39m },
+    status: [33m500[39m,
+    statusText: [32m&apos;Internal Server Error&apos;[39m,
+    headers: Object [AxiosHeaders] {
+      [32m&apos;content-length&apos;[39m: [32m&apos;35&apos;[39m,
+      [32m&apos;content-type&apos;[39m: [32m&apos;application/json&apos;[39m
+    },
+    config: {
+      transitional: [36m[Object][39m,
+      adapter: [36m[Array][39m,
+      transformRequest: [36m[Array][39m,
+      transformResponse: [36m[Array][39m,
+      timeout: [33m0[39m,
+      xsrfCookieName: [32m&apos;XSRF-TOKEN&apos;[39m,
+      xsrfHeaderName: [32m&apos;X-XSRF-TOKEN&apos;[39m,
+      maxContentLength: [33m-1[39m,
+      maxBodyLength: [33m-1[39m,
+      env: [36m[Object][39m,
+      validateStatus: [36m[Function: validateStatus][39m,
+      headers: [36m[Object [AxiosHeaders]][39m,
+      params: [36m[Object][39m,
+      method: [32m&apos;get&apos;[39m,
+      url: [32m&apos;/api/payments&apos;[39m,
+      allowAbsoluteUrls: [33mtrue[39m,
+      data: [90mundefined[39m
+    },
+    request: XMLHttpRequest {
+      open: [36m[Function: open][39m,
+      setRequestHeader: [36m[Function: setRequestHeader][39m,
+      send: [36m[Function: send][39m,
+      abort: [36m[Function: abort][39m,
+      getResponseHeader: [36m[Function (anonymous)][39m,
+      getAllResponseHeaders: [36m[Function (anonymous)][39m,
+      overrideMimeType: [36m[Function: overrideMimeType][39m,
+      onreadystatechange: [36m[Getter/Setter][39m,
+      readyState: [33m4[39m,
+      timeout: [36m[Getter/Setter][39m,
+      withCredentials: [36m[Getter/Setter][39m,
+      upload: XMLHttpRequestUpload {},
+      responseURL: [32m&apos;http://localhost:3000/api/payments?page=1&amp;pageSize=5&amp;search=pay_500&amp;currency=&apos;[39m,
+      status: [33m500[39m,
+      statusText: [32m&apos;Internal Server Error&apos;[39m,
+      responseType: [36m[Getter/Setter][39m,
+      response: [36m[Getter][39m,
+      responseText: [36m[Getter][39m,
+      responseXML: [36m[Getter][39m,
+      UNSENT: [33m0[39m,
+      OPENED: [33m1[39m,
+      HEADERS_RECEIVED: [33m2[39m,
+      LOADING: [33m3[39m,
+      DONE: [33m4[39m,
+      [32mSymbol(SameObject caches)[39m: [36m[Object: null prototype][39m
+    }
+  },
+  status: [33m500[39m
+}
+
+            </system-err>
+        </testcase>
+        <testcase classname="src/App.test.tsx" name="App - Step 6: Currency Filter &gt; should have a currency filter dropdown" time="0.005543917">
+        </testcase>
+        <testcase classname="src/App.test.tsx" name="App - Step 6: Currency Filter &gt; should filter payments by currency when selected" time="0.006370167">
+        </testcase>
+        <testcase classname="src/App.test.tsx" name="App - Step 7: Combined Currency and Payment ID Filter &gt; should filter by both currency and payment ID" time="0.012926">
+        </testcase>
+        <testcase classname="src/App.test.tsx" name="App - Step 8: Pagination &gt; should display pagination controls" time="0.014652125">
+        </testcase>
+        <testcase classname="src/App.test.tsx" name="App - Step 8: Pagination &gt; should disable previous button on first page" time="0.013310125">
+        </testcase>
+    </testsuite>
+    <testsuite name="src/pages/__tests__/PaymentsPage.test.tsx" timestamp="2026-06-15T17:20:39.921Z" hostname="Michaels-Air.lan" tests="4" failures="0" errors="0" skipped="0" time="0.121955167">
+        <testcase classname="src/pages/__tests__/PaymentsPage.test.tsx" name="PaymentsPage - Error message &gt; does not render the error message when there is no error" time="0.058549333">
+        </testcase>
+        <testcase classname="src/pages/__tests__/PaymentsPage.test.tsx" name="PaymentsPage - Currency filter &gt; includes a default &apos;all currencies&apos; option" time="0.010413541">
+        </testcase>
+        <testcase classname="src/pages/__tests__/PaymentsPage.test.tsx" name="PaymentsPage - Currency filter &gt; only shows payments matching the selected currency" time="0.038023333">
+        </testcase>
+        <testcase classname="src/pages/__tests__/PaymentsPage.test.tsx" name="PaymentsPage - Currency filter &gt; resets the currency filter back to default when Clear Filters is clicked" time="0.013592667">
+        </testcase>
+    </testsuite>
+</testsuites>
