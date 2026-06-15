@@ -1,6 +1,7 @@
 import { Payment } from "../types/payment";
 import { Spinner, StatusBadge, Table, TableBodyWrapper, TableCell, TableHeaderWrapper, TableRow } from "./components";
 import { PaymetsTableHeader } from "./PaymentsTableHeader";
+import { formatDate } from "../helpers/formatDate";
 
 export const PaymentsTable = ({ payments, isLoading }: { payments: Payment[]; isLoading: boolean }) => {
     return (<Table>
@@ -18,7 +19,7 @@ export const PaymentsTable = ({ payments, isLoading }: { payments: Payment[]; is
             {payments && !isLoading && payments.map((payment: Payment) => (
                 <TableRow key={payment.id}>
                     <TableCell>{payment.id}</TableCell>
-                    <TableCell>{payment.date}</TableCell>
+                    <TableCell>{formatDate(payment.date)}</TableCell>
                     <TableCell>{payment.amount}</TableCell>
                     <TableCell>{payment.customerName}</TableCell>
                     <TableCell>{payment.currency}</TableCell>

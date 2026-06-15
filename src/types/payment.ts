@@ -6,6 +6,7 @@ export interface Payment {
     date:string;
     id:string;
     status:string;
+    description:string;
 }
 
 export interface PaymentSearchResponse {
