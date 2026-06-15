@@ -19,7 +19,7 @@ export const waitForErrorMessage = async (expectedMessage: string, timeout = 100
     await waitFor(() => {
       expect(screen.getByText(expectedMessage)).toBeInTheDocument();
     }, { timeout });
-  } catch (error) {
+} catch {
     // If the expected message isn't found, let's see what error messages are actually on the page
     const errorElements = screen.queryAllByText(/error|not found|server/i);
     const errorTexts = errorElements.map(el => el.textContent).filter(Boolean);
@@ -90,7 +90,7 @@ describe("App - Step 1: Basic Payment List", () => {
 
     // Check that 5 payments are displayed (pageSize=5)
     const tableRows = screen.getAllByRole("row");
-    console.log('Table rows found:', tableRows);
+    // console.log('Table rows found:', tableRows);
     expect(tableRows).toHaveLength(6); // 1 header row + 5 data rows
   });
 });

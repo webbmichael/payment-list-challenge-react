@@ -3,7 +3,7 @@ export interface Filters {
     currency: string;
 }
 
-export interface Pagination {
+export interface PaginationType {
     page: number;
     pageSize: number;
 }
