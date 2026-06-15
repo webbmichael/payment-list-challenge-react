@@ -171,6 +171,13 @@ export const StatusBadge = styled.span<{ status: string }>`
       : `background-color: #fee2e2; color: #b91c1c;`}
 `;
 
+export const SpinnerWrapper = styled.div`
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 16.625rem;
+`;
+
 export const Spinner = styled.div`
   width: 1.5rem;
   height: 1.5rem;

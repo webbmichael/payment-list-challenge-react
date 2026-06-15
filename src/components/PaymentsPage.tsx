@@ -39,8 +39,8 @@ console.log('data',data)
             <option key={currency} value={currency}>{currency}</option>
           ))}
         </Select>
-        <SearchButton disabled={isFetching} type="submit">{I18N.SEARCH_BUTTON}</SearchButton>
-        <ClearButton disabled={isFetching} onClick={handleClear}>
+        <SearchButton type="submit">{I18N.SEARCH_BUTTON}</SearchButton>
+        <ClearButton onClick={handleClear}>
           {I18N.CLEAR_FILTERS}
         </ClearButton>
       </FilterRow>
