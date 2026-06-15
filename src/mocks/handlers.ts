@@ -1,4 +1,4 @@
-import { http, HttpResponse } from "msw";
+import {delay, http, HttpResponse } from "msw";
 import {
   mockPayments123,
   mockPayments000,
@@ -27,6 +27,9 @@ allPayments.forEach(payment => {
 
 export const handlers = [
   http.get(`*${API_URL}`, async ({ request }) => {
+    // Uncomment the line below to simulate network delay for testing loading states
+    // await delay(5000);
+
     const url = new URL(request.url);
     const search = url.searchParams.get("search")?.toLowerCase() || "";
     const currency = url.searchParams.get("currency") || "";
