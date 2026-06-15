@@ -1,4 +1,4 @@
-import {delay, http, HttpResponse } from "msw";
+import { http, HttpResponse } from "msw";
 import {
   mockPayments123,
   mockPayments000,
@@ -27,7 +27,8 @@ allPayments.forEach(payment => {
 
 export const handlers = [
   http.get(`*${API_URL}`, async ({ request }) => {
-    // Uncomment the line below to simulate network delay for testing loading states
+    // To simulate network delay for testing loading states, import `delay` from
+    // "msw" and uncomment the line below:
     // await delay(5000);
 
     const url = new URL(request.url);
