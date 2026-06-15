@@ -1,5 +1,4 @@
-import { http, HttpResponse } from "msw";
-// import {delay} from "msw"
+import {delay, http, HttpResponse } from "msw";
 import {
   mockPayments123,
   mockPayments000,
@@ -63,14 +62,14 @@ export const handlers = [
     // Filter payments based on search criteria and filters
     filteredPayments = allPayments.filter((pay) => {
       // Search filter
-      const matchesSearch = !search ||
+      const matchesSearch = !search || 
         pay.id.toLowerCase().includes(search) ||
         pay.status?.toLowerCase().includes(search) ||
         pay.currency?.toLowerCase().includes(search);
-
+      
       // Currency filter
       const matchesCurrency = !currency || pay.currency === currency;
-
+      
       return matchesSearch && matchesCurrency;
     });
 
