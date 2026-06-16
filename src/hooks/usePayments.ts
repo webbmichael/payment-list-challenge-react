@@ -4,9 +4,10 @@ import { useQuery, keepPreviousData } from "@tanstack/react-query";
 import { API_URL } from "../constants/index";
 import { getPaymentsError } from "../helpers/getPaymentsError";
 import type { Filters, PaginationType } from "../types/filters";
+import type { PaymentSearchResponse } from "../types/payment";
 
-const fetchPayments = async (filters: Filters, pagination: PaginationType) => {
-  const { data } = await axios.get(API_URL, { params: { ...pagination, ...filters } });
+const fetchPayments = async (filters: Filters, pagination: PaginationType): Promise<PaymentSearchResponse> => {
+  const { data } = await axios.get<PaymentSearchResponse>(API_URL, { params: { ...pagination, ...filters } });
   return data;
 }
 
