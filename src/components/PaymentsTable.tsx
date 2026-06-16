@@ -1,13 +1,13 @@
 import { Payment } from "../types/payment";
 import { Spinner, SpinnerWrapper, StatusBadge, Table, TableBodyWrapper, TableCell, TableHeaderWrapper, TableRow } from "./components";
-import { PaymetsTableHeader } from "./PaymentsTableHeader";
+import { PaymentsTableHeader } from "./PaymentsTableHeader";
 import { formatDate } from "../helpers/formatDate";
 
 export const PaymentsTable = ({ payments, isLoading }: { payments: Payment[]; isLoading: boolean }) => {
     return (<>
         <Table>
             <TableHeaderWrapper>
-                <PaymetsTableHeader />
+                <PaymentsTableHeader />
             </TableHeaderWrapper>
 
             <TableBodyWrapper>

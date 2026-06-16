@@ -1,7 +1,7 @@
 import { I18N } from "../constants/i18n";
 import { TableHeader, TableHeaderRow } from "./components";
 
-export const PaymetsTableHeader = () => <TableHeaderRow>
+export const PaymentsTableHeader = () => <TableHeaderRow>
     <TableHeader>{I18N.TABLE_HEADER_PAYMENT_ID}</TableHeader>
 
     <TableHeader>{I18N.TABLE_HEADER_DATE}</TableHeader>
